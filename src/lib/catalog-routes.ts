@@ -10,6 +10,8 @@ import { getPost, BLOG_CATEGORIES } from "@/lib/data/blog";
 import { COLOR_FAMILIES } from "@/lib/data/families";
 import { DESIGN_SYSTEM_ROUTES } from "@/lib/data/design-systems";
 import { getRobloxById } from "@/lib/data/color-codes/roblox";
+import { getInspirationCategory, getInspirationPalette } from "@/lib/inspiration";
+import { getShadePage } from "@/lib/shades";
 import { CODE_FORMATS } from "@/lib/codegen";
 import { isValidHex, normalizeHex } from "@/lib/colors/convert";
 
@@ -67,6 +69,10 @@ export function catalogRouteDecision(pathname: string): CatalogDecision | null {
         return getFlag(slug) ? null : missing;
       case "colors-that-go-with":
         return getCombinationBase(slug) ? null : missing;
+      case "inspiration":
+        return getInspirationCategory(slug) || getInspirationPalette(slug) ? null : missing;
+      case "shades":
+        return getShadePage(slug) ? null : missing;
       case "developers":
         return CODE_FORMATS.some((format) => format.slug === slug) ? null : missing;
     }

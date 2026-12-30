@@ -59,6 +59,7 @@ export const SECTION_SOURCES = {
   gradients: ["src/lib/data/gradient-library.ts", "src/lib/data/studio-gradients.ts", "src/app/gradient-library"],
   flags: ["src/lib/data/flags.json", "src/app/flags"],
   teams: ["src/lib/data/teams.json", "src/app/teams"],
+  shades: ["src/lib/shades.ts", "src/app/shades"],
   combinations: ["src/lib/data/combination-colors.json", "src/lib/colors/combinations.ts", "src/app/colors-that-go-with"],
 };
 

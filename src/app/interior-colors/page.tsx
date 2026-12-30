@@ -81,6 +81,10 @@ export default async function InteriorColorsPage({
           Planning paint first? Try{" "}
           <Link href="/house-color-combinations" className="font-medium text-primary underline-offset-4 hover:underline">
             house color combinations
+          </Link>{" "}
+          or browse curated{" "}
+          <Link href="/inspiration/living-room" className="font-medium text-primary underline-offset-4 hover:underline">
+            living room palettes
           </Link>
           .
         </p>

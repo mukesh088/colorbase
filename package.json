@@ -23,6 +23,7 @@
     "seo:audit": "node scripts/seo-audit.mjs",
     "seo:dates": "node scripts/generate-content-dates.mjs",
     "seo:indexnow": "node scripts/indexnow.mjs",
+    "pinterest:export": "node scripts/pinterest-export.mjs",
     "keywords:inventory": "node scripts/generate-keyword-inventory.mjs"
   },
   "dependencies": {

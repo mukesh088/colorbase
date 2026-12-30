@@ -51,3 +51,6 @@ next-env.d.ts
 # Generated 256k query inventory (rebuild with npm run keywords:inventory)
 /data/keyword-inventory-256k.csv
 .next-verify/
+
+# Generated Pinterest CSV and images
+pinterest-out/

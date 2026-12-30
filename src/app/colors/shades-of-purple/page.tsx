@@ -4,6 +4,8 @@ import { createPageMetadata, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { JsonLd } from "@/components/seo/json-ld";
 import { CopyButton } from "@/components/color/copy-button";
+import { ShadeChart } from "@/components/inspiration/shade-chart";
+import { getShadePage, getShades } from "@/lib/shades";
 import { ArrowRight, Sparkles, HelpCircle, Palette } from "lucide-react";
 
 export const metadata: Metadata = createPageMetadata({
@@ -119,6 +121,15 @@ export default function ShadesOfPurplePage() {
         </div>
       </section>
 
+      {/* Full chart */}
+      <section className="mt-12">
+        <h2 className="font-display text-xl font-bold tracking-tight sm:text-2xl">Purple shade chart</h2>
+        <p className="mt-2 mb-5 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          Compare up to 50 named purples, sort them from light to dark or warm to cool, and download the chart.
+        </p>
+        <ShadeChart label="Purple" slug="purple" shades={getShades(getShadePage("purple")!)} />
+      </section>
+
       {/* FAQs */}
       <section className="mt-12 rounded-2xl border border-border bg-card p-6 sm:p-8">
         <div className="flex items-center gap-2">
@@ -158,6 +169,12 @@ export default function ShadesOfPurplePage() {
             className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium hover:border-primary/50 hover:text-primary transition-colors"
           >
             Lilac Color Details <ArrowRight className="h-3 w-3" />
+          </Link>
+          <Link
+            href="/shades"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium hover:border-primary/50 hover:text-primary transition-colors"
+          >
+            All Shade Charts <ArrowRight className="h-3 w-3" />
           </Link>
           <Link
             href="/complementary-colors"

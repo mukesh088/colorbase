@@ -21,6 +21,8 @@ import { getCombinationBases } from "@/lib/colors/combinations";
 import { getIndexableFlags } from "@/lib/data/flags";
 import { getIndexableTeams, teamPath } from "@/lib/data/teams";
 import { isoToDate as toDate, latestIso as latest, routeLastModified, sectionLastModified } from "@/lib/content-dates";
+import { getLiveCategories, getPublishedPalettes, palettePath } from "@/lib/inspiration";
+import { SHADE_PAGES } from "@/lib/shades";
 import retiredToolSlugs from "../../retired-tools";
 
 /** Sitemap sections. Each becomes one or more `/sitemaps/<file>.xml` files. */
@@ -35,6 +37,8 @@ export const SITEMAP_IDS = [
   "combinations",
   "flags",
   "teams",
+  "inspiration",
+  "shades",
 ] as const;
 export type SitemapId = (typeof SITEMAP_IDS)[number];
 
@@ -165,6 +169,24 @@ export function sitemapForId(id: string): MetadataRoute.Sitemap {
         entry("/teams", lastModified, 0.7),
         ...leagues.map((l) => entry(`/teams/${l}`, lastModified, 0.65)),
         ...verified.map((t) => entry(teamPath(t), lastModified, 0.6)),
+      ];
+    }
+    case "inspiration": {
+      const palettes = getPublishedPalettes();
+      const updated = (list: typeof palettes) => toDate(latest(...list.map((p) => p.updatedAt ?? p.publishedAt)));
+      return [
+        entry("/inspiration", updated(palettes), 0.9),
+        ...getLiveCategories().map((c) =>
+          entry(palettePath(c.slug), updated(palettes.filter((p) => p.categories.includes(c.slug))), 0.8)
+        ),
+        ...palettes.map((p) => entry(palettePath(p.slug), updated([p]), 0.8)),
+      ];
+    }
+    case "shades": {
+      const lastModified = sectionLastModified("shades");
+      return [
+        entry("/shades", lastModified, 0.7),
+        ...SHADE_PAGES.filter((p) => p.path.startsWith("/shades/")).map((p) => entry(p.path, lastModified, 0.7)),
       ];
     }
     default:

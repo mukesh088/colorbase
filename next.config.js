@@ -100,6 +100,17 @@ const nextConfig = {
   },
   async headers() {
     return [
+      // The last matching rule wins, so the HTML default has to come first.
+      {
+        source: "/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: htmlCacheControl,
+          },
+          ...securityHeaders,
+        ],
+      },
       {
         source: "/_next/static/:path*",
         headers: [
@@ -116,16 +127,6 @@ const nextConfig = {
           {
             key: "Cache-Control",
             value: "public, max-age=604800, stale-while-revalidate=2592000",
-          },
-          ...securityHeaders,
-        ],
-      },
-      {
-        source: "/:path*",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: htmlCacheControl,
           },
           ...securityHeaders,
         ],
@@ -218,6 +219,17 @@ const nextConfig = {
       {
         source: "/colors/kits/flat-ui",
         destination: "/colors/flat-ui",
+        permanent: true,
+      },
+      {
+        // The purple chart lives on the page that was already indexed.
+        source: "/shades/purple",
+        destination: "/colors/shades-of-purple",
+        permanent: true,
+      },
+      {
+        source: "/shades/gray",
+        destination: "/shades/grey",
         permanent: true,
       },
       {

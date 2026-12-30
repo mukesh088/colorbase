@@ -9,9 +9,11 @@ import { getHeart, toggleHeart } from "@/lib/palettes/db";
 export function PaletteHeart({
   id,
   className,
+  onToggle,
 }: {
   id: string;
   className?: string;
+  onToggle?: (saved: boolean) => void;
 }) {
   const [liked, setLiked] = useState(false);
   const [ready, setReady] = useState(false);
@@ -45,6 +47,7 @@ export function PaletteHeart({
         try {
           const next = await toggleHeart(id);
           setLiked(next);
+          onToggle?.(next);
           toast.success(next ? "Palette saved on this device" : "Palette removed from saved palettes");
         } catch {
           toast.error("Could not save this palette. Check that browser storage is available.");

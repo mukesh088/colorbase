@@ -42,7 +42,7 @@ export const SOCIAL_PROFILES = {
   instagram: "https://www.instagram.com/colorfullworld5142",
   github: "https://github.com/mukesh088/colorbase",
   x: "https://x.com/colorbase_in",
-  pinterest: "https://pin.it/6903eoV8M",
+  pinterest: "https://www.pinterest.com/colorbase_in/",
   medium: "https://medium.com/@colorbase",
   /** Android app listing (from docs/SEO_GEO_PLAN.md). */
   playStore: "https://play.google.com/store/apps/details?id=com.colorbase.app",

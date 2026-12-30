@@ -9,6 +9,8 @@ const FOOTER_GROUPS = [
       { href: "/color-names", label: "Color names" },
       { href: "/colors/family/blue", label: "Families" },
       { href: "/palette-library", label: "Palettes" },
+      { href: "/inspiration", label: "Color inspiration" },
+      { href: "/shades", label: "Color shade charts" },
       { href: "/interior-colors", label: "Interior colors" },
       { href: "/colors-that-go-with", label: "Colors that go together" },
       { href: "/explore-colors", label: "Explore HEX" },

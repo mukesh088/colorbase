@@ -1,0 +1,2389 @@
+[
+  {
+    "id": "desert-sunset",
+    "slug": "desert-sunset",
+    "title": "Desert Sunset",
+    "scene": "dunes",
+    "categories": [
+      "nature",
+      "earth-tones",
+      "living-room",
+      "aesthetic"
+    ],
+    "mood": [
+      "warm",
+      "grounded",
+      "romantic"
+    ],
+    "tags": [
+      "desert",
+      "clay",
+      "peach",
+      "plum",
+      "boho"
+    ],
+    "season": [
+      "summer",
+      "autumn"
+    ],
+    "room": [
+      "living-room"
+    ],
+    "description": "Clay, canyon rose and peach against a dusk plum, taken from a desert terrace at golden hour.",
+    "introduction": "The six colors follow a desert evening in order: sunlit clay first, then peach sky, pale sand, cactus and finally the plum shadow that arrives after the sun drops.",
+    "colors": [
+      { "name": "Dune Clay", "hex": "#A45C40", "recommendedUse": "Feature wall, leather seating or a brand's lead color", "share": 20 },
+      { "name": "Canyon Rose", "hex": "#C97C5D", "recommendedUse": "Cushions, throws and secondary panels", "share": 15 },
+      { "name": "Sunset Peach", "hex": "#F3B289", "recommendedUse": "Lampshades, highlights and soft backgrounds", "share": 15 },
+      { "name": "Oasis Mist", "hex": "#EDE3D6", "recommendedUse": "Main walls, page background or paper stock", "share": 35 },
+      { "name": "Cactus Sage", "hex": "#9CA77B", "recommendedUse": "Plants, ceramics and small cool relief", "share": 10 },
+      { "name": "Twilight Plum", "hex": "#6E4B5C", "recommendedUse": "Text, trim or one dark accent", "share": 5 }
+    ],
+    "whyItWorks": "Four of the six colors sit in the same orange-red range and differ mostly in lightness, so they blend without effort. Cactus Sage and Twilight Plum are the two outsiders, and they stop the scheme from turning into a single block of orange.",
+    "balance": "Let Oasis Mist cover the largest area and use Dune Clay or Canyon Rose for the next largest. Sage and plum work best in small, repeated touches.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "Paint walls Oasis Mist, choose a Dune Clay sofa or rug and add Canyon Rose cushions. One Twilight Plum throw is enough depth."
+      },
+      {
+        "title": "Travel or café branding",
+        "description": "Set headlines in Twilight Plum on Oasis Mist and keep Sunset Peach for panels behind photography."
+      },
+      {
+        "title": "Boho invitations",
+        "description": "Print on a warm off-white stock with a Dune Clay border and a sage botanical detail."
+      }
+    ],
+    "mistakes": [
+      "Using clay, rose and peach at equal size, which flattens the sunset effect into one mid-tone.",
+      "Pairing the scheme with a blue-white ceiling or paper. A creamy white keeps the clays from looking dirty."
+    ],
+    "alternative": "For a cooler version, swap Sunset Peach for more Cactus Sage and let plum become the second color.",
+    "relatedPalettes": [
+      "terracotta-courtyard",
+      "desert-sand",
+      "earthy-terracotta"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612922715/",
+    "image": "/assets/inspiration/desert-sunset.webp",
+    "pinterestImage": "/assets/inspiration/desert-sunset.jpg",
+    "imageAlt": "Desert terrace at sunset with lanterns and cacti, overlaid with six labelled swatches: Dune Clay, Canyon Rose, Sunset Peach, Oasis Mist, Cactus Sage and Twilight Plum",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "terracotta-courtyard",
+    "slug": "terracotta-courtyard",
+    "title": "Terracotta Courtyard",
+    "scene": "pots",
+    "categories": [
+      "nature",
+      "earth-tones",
+      "kitchen",
+      "living-room"
+    ],
+    "mood": [
+      "warm",
+      "rustic",
+      "relaxed"
+    ],
+    "tags": [
+      "terracotta",
+      "mediterranean",
+      "olive",
+      "limewash",
+      "courtyard"
+    ],
+    "season": [
+      "spring",
+      "summer"
+    ],
+    "room": [
+      "kitchen",
+      "living-room"
+    ],
+    "description": "Sun-baked terracotta, limewash white and olive tile from a flower-filled courtyard.",
+    "introduction": "This palette comes from a sheltered courtyard: rough limewashed walls, terracotta pots in full sun and olive-green tile in the shade.",
+    "colors": [
+      { "name": "Terracotta Sun", "hex": "#B55E3C", "recommendedUse": "Floor tile, pots or a lead brand color", "share": 20 },
+      { "name": "Clay Rose", "hex": "#C9816A", "recommendedUse": "Textiles, plaster accents and secondary panels", "share": 12 },
+      { "name": "Sandstone", "hex": "#E4C8A8", "recommendedUse": "Wood tones, worktops and card backgrounds", "share": 18 },
+      { "name": "Lime Wash", "hex": "#F3EFE6", "recommendedUse": "Walls, page background and negative space", "share": 35 },
+      { "name": "Olive Tile", "hex": "#7C8B62", "recommendedUse": "Cabinets, splashback or botanical details", "share": 10 },
+      { "name": "Courtyard Shadow", "hex": "#5A4A43", "recommendedUse": "Ironwork, text and grounding details", "share": 5 }
+    ],
+    "whyItWorks": "Terracotta and olive are loosely opposite on the wheel, but both are muted by brown, so the contrast reads as natural rather than bright. Lime Wash gives them the breathing room that a sunny white wall would.",
+    "balance": "Start with a lot of Lime Wash, then choose either terracotta or olive as the lead. Running both at full strength makes them compete.",
+    "usageIdeas": [
+      {
+        "title": "Kitchen",
+        "description": "Olive Tile lower cabinets, Lime Wash walls and a terracotta floor. Carry Sandstone through in timber or stone."
+      },
+      {
+        "title": "Restaurant menus",
+        "description": "Use Courtyard Shadow for text and Terracotta Sun for section titles on a Lime Wash sheet."
+      },
+      {
+        "title": "Patio styling",
+        "description": "Group unglazed pots in two clay tones and let foliage supply the green."
+      }
+    ],
+    "mistakes": [
+      "Choosing glossy orange tile. The palette depends on matte, slightly dusty surfaces.",
+      "Matching the grout or trim to pure white, which cuts the wall into a grid."
+    ],
+    "alternative": "If terracotta is too strong for a small room, lead with Sandstone and use Terracotta Sun only in pots and textiles.",
+    "relatedPalettes": [
+      "desert-sunset",
+      "earthy-terracotta",
+      "jaipur-rose"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612922717/",
+    "image": "/assets/inspiration/terracotta-courtyard.webp",
+    "pinterestImage": "/assets/inspiration/terracotta-courtyard.jpg",
+    "imageAlt": "Terracotta courtyard with bougainvillea and clay pots, overlaid with six labelled swatches: Terracotta Sun, Clay Rose, Sandstone, Lime Wash, Olive Tile and Courtyard Shadow",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "monsoon-backwaters",
+    "slug": "monsoon-backwaters",
+    "title": "Monsoon Backwaters",
+    "scene": "forest",
+    "categories": [
+      "nature",
+      "bathroom",
+      "aesthetic"
+    ],
+    "mood": [
+      "fresh",
+      "calm",
+      "lush"
+    ],
+    "tags": [
+      "kerala",
+      "rainforest",
+      "teal",
+      "leaf green",
+      "tropical"
+    ],
+    "season": [
+      "summer",
+      "monsoon"
+    ],
+    "room": [
+      "bathroom"
+    ],
+    "description": "Banana leaf, rice-field green and backwater teal under a rain-grey tropical sky.",
+    "introduction": "Rain changes tropical color. The greens get brighter, the water turns deep teal and the sky drops to a soft grey, and this palette records that moment on the backwaters.",
+    "colors": [
+      { "name": "Banana Leaf", "hex": "#4F7F2F", "recommendedUse": "Planting, packaging or a strong lead color", "share": 18 },
+      { "name": "Rice Field", "hex": "#A8C95A", "recommendedUse": "Small highlights and active states", "share": 8 },
+      { "name": "Backwater Teal", "hex": "#2E6B66", "recommendedUse": "Tile, cabinetry and deep backgrounds", "share": 24 },
+      { "name": "Monsoon Mist", "hex": "#C9D8D0", "recommendedUse": "Walls, page background and towels", "share": 32 },
+      { "name": "Rain Cloud", "hex": "#5E6B73", "recommendedUse": "Stone, fixtures and secondary text", "share": 10 },
+      { "name": "Coconut Husk", "hex": "#8A6A44", "recommendedUse": "Wood, rattan and woven texture", "share": 8 }
+    ],
+    "whyItWorks": "Teal and leaf green are neighbours on the color wheel, so they feel like one landscape. Rain Cloud quiets them, and Coconut Husk adds the only warm note, which keeps the scheme from feeling cold.",
+    "balance": "Monsoon Mist and Backwater Teal should carry most of the space. Rice Field is the brightest color here and needs the least area.",
+    "usageIdeas": [
+      {
+        "title": "Bathroom",
+        "description": "Backwater Teal tile to half height, Monsoon Mist above, and a wooden stool or bath tray in Coconut Husk."
+      },
+      {
+        "title": "Eco or travel brand",
+        "description": "Lead with Backwater Teal, use Monsoon Mist for backgrounds and save Rice Field for buttons or labels."
+      },
+      {
+        "title": "Balcony or plant corner",
+        "description": "Let real foliage provide the greens and repeat Rain Cloud in planters."
+      }
+    ],
+    "mistakes": [
+      "Painting a whole wall Rice Field. It looks sharp in rain light and acidic under warm bulbs.",
+      "Leaving out the brown. Without Coconut Husk the scheme can look clinical."
+    ],
+    "alternative": "For a quieter room, replace Rice Field with a second, paler helping of Monsoon Mist.",
+    "relatedPalettes": [
+      "forest-retreat",
+      "ocean-breeze",
+      "sage-green-serenity"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612766611/",
+    "image": "/assets/inspiration/monsoon-backwaters.webp",
+    "pinterestImage": "/assets/inspiration/monsoon-backwaters.jpg",
+    "imageAlt": "Rain over palm-lined backwaters with a thatched boat, overlaid with six labelled swatches: Banana Leaf, Rice Field, Backwater Teal, Monsoon Mist, Rain Cloud and Coconut Husk",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "spice-market",
+    "slug": "spice-market",
+    "title": "Spice Market",
+    "scene": "pots",
+    "categories": [
+      "branding",
+      "kitchen",
+      "fashion",
+      "earth-tones"
+    ],
+    "mood": [
+      "energetic",
+      "rich",
+      "festive"
+    ],
+    "tags": [
+      "saffron",
+      "turmeric",
+      "chilli",
+      "food",
+      "indian"
+    ],
+    "season": [
+      "autumn"
+    ],
+    "room": [
+      "kitchen"
+    ],
+    "occasion": [
+      "festival"
+    ],
+    "description": "Saffron, turmeric, cardamom and chilli red grounded by cinnamon and clove.",
+    "introduction": "Sacks of whole spices are already a finished color scheme. The hot saffron and chilli tones are balanced by the brown of bark and clove that sits beside them on every stall.",
+    "colors": [
+      { "name": "Saffron Thread", "hex": "#F07A1A", "recommendedUse": "Calls to action, labels and feature details", "share": 20 },
+      { "name": "Turmeric", "hex": "#E3A21A", "recommendedUse": "Large warm panels and textiles", "share": 25 },
+      { "name": "Cardamom", "hex": "#9BAA5A", "recommendedUse": "Cool relief and secondary labels", "share": 12 },
+      { "name": "Chilli Red", "hex": "#B3261E", "recommendedUse": "Emphasis, seals and small accents", "share": 13 },
+      { "name": "Cinnamon Bark", "hex": "#8B4A2B", "recommendedUse": "Wood, leather and secondary blocks", "share": 15 },
+      { "name": "Clove", "hex": "#3B2418", "recommendedUse": "Text, outlines and dark backgrounds", "share": 15 }
+    ],
+    "whyItWorks": "Orange, yellow and red are adjacent hues, so they feel hot together rather than chaotic. Cardamom interrupts the heat, and the two browns are simply darker, quieter versions of the same oranges.",
+    "balance": "Pick one hot color to lead. Turmeric is the easiest at large scale; Chilli Red has the most impact when it is rare.",
+    "usageIdeas": [
+      {
+        "title": "Food packaging",
+        "description": "Give each product its own spice color and tie the range together with Clove text and one shared layout."
+      },
+      {
+        "title": "Festive outfits",
+        "description": "Wear Turmeric as the main fabric with a Chilli Red border, then finish with brown leather or antique gold."
+      },
+      {
+        "title": "Kitchen accents",
+        "description": "Keep walls neutral and bring the colors in through jars, tea towels and one painted shelf."
+      }
+    ],
+    "mistakes": [
+      "Setting white body text on Turmeric, which is too light to support it. Use Clove instead.",
+      "Using all four bright colors at the same size, so nothing looks important."
+    ],
+    "alternative": "For everyday interiors, lead with Cinnamon Bark and a cream neutral and treat the bright spices as accessories.",
+    "relatedPalettes": [
+      "jaipur-rose",
+      "terracotta-courtyard",
+      "vintage-coffee"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612766614/",
+    "image": "/assets/inspiration/spice-market.webp",
+    "pinterestImage": "/assets/inspiration/spice-market.jpg",
+    "imageAlt": "Open sacks of colorful spices, overlaid with six labelled swatches: Saffron Thread, Turmeric, Cardamom, Chilli Red, Cinnamon Bark and Clove",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "jaipur-rose",
+    "slug": "jaipur-rose",
+    "title": "Jaipur Rose",
+    "scene": "arches",
+    "categories": [
+      "wedding",
+      "fashion",
+      "aesthetic",
+      "branding"
+    ],
+    "mood": [
+      "joyful",
+      "festive",
+      "romantic"
+    ],
+    "tags": [
+      "jaipur",
+      "pink city",
+      "marigold",
+      "peacock",
+      "indian wedding"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "occasion": [
+      "wedding",
+      "festival"
+    ],
+    "description": "Pink-city rose, marigold and peacock teal inspired by the painted arches of Jaipur.",
+    "introduction": "Jaipur's old city pairs rosy sandstone with marigold garlands and flashes of painted teal. The palette keeps that mix of soft walls and confident decoration.",
+    "colors": [
+      { "name": "Jaipur Rose", "hex": "#D9777A", "recommendedUse": "Drapes, outfits and lead panels", "share": 22 },
+      { "name": "Sandstone Blush", "hex": "#F2B8A2", "recommendedUse": "Table linen and soft backgrounds", "share": 20 },
+      { "name": "Terracotta Arch", "hex": "#B5523B", "recommendedUse": "Borders, frames and warm depth", "share": 12 },
+      { "name": "Marigold Dust", "hex": "#F2B33D", "recommendedUse": "Garlands, highlights and foil-like detail", "share": 12 },
+      { "name": "Palace Cream", "hex": "#FBF1E3", "recommendedUse": "Stationery, walls and page background", "share": 26 },
+      { "name": "Peacock Teal", "hex": "#1F6F78", "recommendedUse": "Contrast text, doors and statement accents", "share": 8 }
+    ],
+    "whyItWorks": "Rose, blush, terracotta and marigold move gradually from pink to yellow. Peacock Teal sits across the wheel from the terracotta, so even a small amount looks deliberate and jewel-like.",
+    "balance": "Palace Cream and the two pinks should do most of the work. Keep marigold and teal for the details people look at closely.",
+    "usageIdeas": [
+      {
+        "title": "Wedding décor",
+        "description": "Rose drapes, blush linen and real marigolds, with teal limited to glassware, signage or one lounge chair."
+      },
+      {
+        "title": "Mehndi or haldi invitation",
+        "description": "Palace Cream card, a Terracotta Arch border and Peacock Teal lettering."
+      },
+      {
+        "title": "Boutique identity",
+        "description": "Use teal for the wordmark and rose for packaging so the shop is recognizable from either color."
+      }
+    ],
+    "mistakes": [
+      "Giving teal and terracotta equal space. They are strong opposites and will vibrate.",
+      "Using synthetic neon pinks beside the palette, which makes the sandstone tones look faded."
+    ],
+    "alternative": "For a daytime ceremony, drop Terracotta Arch and let blush, cream and marigold lead.",
+    "relatedPalettes": [
+      "spice-market",
+      "desert-sunset",
+      "burgundy-wedding"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612766609/",
+    "image": "/assets/inspiration/jaipur-rose.webp",
+    "pinterestImage": "/assets/inspiration/jaipur-rose.jpg",
+    "imageAlt": "Rose-pink Jaipur street with carved arches and marigold garlands, overlaid with six labelled swatches: Jaipur Rose, Sandstone Blush, Terracotta Arch, Marigold Dust, Palace Cream and Peacock Teal",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "frosted-pine",
+    "slug": "frosted-pine",
+    "title": "Frosted Pine",
+    "scene": "snow",
+    "categories": [
+      "nature",
+      "seasonal",
+      "bedroom"
+    ],
+    "mood": [
+      "quiet",
+      "crisp",
+      "restful"
+    ],
+    "tags": [
+      "winter",
+      "pine",
+      "ice blue",
+      "lavender",
+      "snow"
+    ],
+    "season": [
+      "winter"
+    ],
+    "room": [
+      "bedroom"
+    ],
+    "description": "Snow-dusted pine, arctic blue and pale lavender warmed by a touch of hearth taupe.",
+    "introduction": "Early light on snow is rarely pure white. This palette separates it into blue, silver and faint lavender, with dark pine and a warm taupe to hold everything in place.",
+    "colors": [
+      { "name": "Frost Pine", "hex": "#5D7468", "recommendedUse": "Joinery, upholstery and dark anchors", "share": 15 },
+      { "name": "Arctic Sky", "hex": "#B9D6E8", "recommendedUse": "Bedding, soft panels and calm accents", "share": 18 },
+      { "name": "Silver Birch", "hex": "#D8DEE4", "recommendedUse": "Secondary walls and card backgrounds", "share": 20 },
+      { "name": "Snowdrift", "hex": "#FAFBFB", "recommendedUse": "Main background, ceilings and white space", "share": 30 },
+      { "name": "Ice Lavender", "hex": "#C9C4DC", "recommendedUse": "Throws, highlights and gentle contrast", "share": 9 },
+      { "name": "Hearth Taupe", "hex": "#B4A59A", "recommendedUse": "Wood, wool and warmth", "share": 8 }
+    ],
+    "whyItWorks": "Blue, silver and lavender have similar lightness and low saturation, so the eye moves between them slowly. Frost Pine supplies structure, and Hearth Taupe prevents the room from feeling unheated.",
+    "balance": "Keep at least half of the scheme in Snowdrift and Silver Birch. Pine is the only dark color, so place it where you want people to look.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Snowdrift walls, Arctic Sky bedding and a Frost Pine headboard, plus a taupe wool blanket."
+      },
+      {
+        "title": "Winter cards",
+        "description": "Print a pine illustration on Snowdrift and use Ice Lavender for envelopes or shadows."
+      },
+      {
+        "title": "Wellness website",
+        "description": "Use Snowdrift and Silver Birch for sections and Frost Pine for buttons and headings."
+      }
+    ],
+    "mistakes": [
+      "Skipping the taupe in a north-facing room, where the blues will already look colder.",
+      "Using Ice Lavender for text or icons. It is far too pale to read on white."
+    ],
+    "alternative": "For a cozier version, double the Hearth Taupe and replace Arctic Sky with cream.",
+    "relatedPalettes": [
+      "winter-wonderland",
+      "forest-retreat",
+      "scandinavian-neutral"
+    ],
+    "origin": "pinterest",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "pinterestPinUrl": "https://www.pinterest.com/pin/264938390612922716/",
+    "image": "/assets/inspiration/frosted-pine.webp",
+    "pinterestImage": "/assets/inspiration/frosted-pine.jpg",
+    "imageAlt": "Snow-covered pine forest and mountains at dawn, overlaid with six labelled swatches: Frost Pine, Arctic Sky, Silver Birch, Snowdrift, Ice Lavender and Hearth Taupe",
+    "imageCredit": "Original ColorBase Pin artwork",
+    "editorsPick": true
+  },
+  {
+    "id": "sage-green-serenity",
+    "slug": "sage-green-serenity",
+    "title": "Sage Green Serenity",
+    "scene": "bedroom",
+    "categories": [
+      "bedroom",
+      "bathroom",
+      "living-room",
+      "aesthetic"
+    ],
+    "mood": [
+      "calm",
+      "natural",
+      "restful"
+    ],
+    "tags": [
+      "sage",
+      "green",
+      "linen",
+      "spa"
+    ],
+    "season": [
+      "spring"
+    ],
+    "room": [
+      "bedroom",
+      "bathroom",
+      "living-room"
+    ],
+    "description": "Layered sage greens with linen white and oat for quiet, restful rooms.",
+    "introduction": "Sage is easiest to live with when it appears in more than one strength. Here three greens share the same grey undertone, so a wall, a cushion and a plant all look related.",
+    "colors": [
+      { "name": "Morning Sage", "hex": "#B7C4A8", "recommendedUse": "Main walls or large panels", "share": 30 },
+      { "name": "Herb Garden", "hex": "#87997A", "recommendedUse": "Bedding, cabinets and secondary blocks", "share": 18 },
+      { "name": "Deep Thyme", "hex": "#4F5F4A", "recommendedUse": "Text, frames and grounding accents", "share": 8 },
+      { "name": "Washed Linen", "hex": "#F4F1E8", "recommendedUse": "Ceiling, trim and page background", "share": 28 },
+      { "name": "Oat Milk", "hex": "#DCD0BC", "recommendedUse": "Textiles, wood and warm neutrals", "share": 16 }
+    ],
+    "whyItWorks": "All three greens lean slightly grey and yellow, which removes the sharpness people often dislike in green. Oat Milk repeats that yellow undertone in a neutral, so nothing looks out of place.",
+    "balance": "Use Morning Sage or Washed Linen as the main color, not both in equal parts. Deep Thyme should stay below a tenth of the room.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Paint the wall behind the bed Morning Sage and keep the other three Washed Linen. Choose oat-colored bedding."
+      },
+      {
+        "title": "Bathroom",
+        "description": "Pair Herb Garden vanity doors with linen-white tile and brushed brass or pale oak."
+      },
+      {
+        "title": "Skincare branding",
+        "description": "Set Deep Thyme type on Washed Linen and use Morning Sage for cartons."
+      }
+    ],
+    "mistakes": [
+      "Testing sage only at midday. It shifts towards grey in north light and yellow under warm lamps.",
+      "Adding mint or lime accents, which make sage look dull by comparison."
+    ],
+    "alternative": "For more warmth, replace Herb Garden with a muted clay and keep the pale sage walls.",
+    "relatedPalettes": [
+      "japandi-home",
+      "sage-green-wedding",
+      "forest-retreat"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "lavender-dreams",
+    "slug": "lavender-dreams",
+    "title": "Lavender Dreams",
+    "scene": "fields",
+    "categories": [
+      "pastel",
+      "bedroom",
+      "aesthetic",
+      "nature"
+    ],
+    "mood": [
+      "dreamy",
+      "soft",
+      "restful"
+    ],
+    "tags": [
+      "lavender",
+      "lilac",
+      "purple",
+      "provence"
+    ],
+    "season": [
+      "summer"
+    ],
+    "room": [
+      "bedroom"
+    ],
+    "description": "Lilac haze, field lavender and dusk violet balanced with cream and dry straw.",
+    "introduction": "Lavender fields are not only purple. The dry straw between the rows and the pale evening sky are what make the flowers glow, so this palette includes both.",
+    "colors": [
+      { "name": "Lilac Haze", "hex": "#DCD2EC", "recommendedUse": "Walls, backgrounds and soft panels", "share": 30 },
+      { "name": "Field Lavender", "hex": "#A892CC", "recommendedUse": "Bedding, illustrations and lead accents", "share": 20 },
+      { "name": "Dusk Violet", "hex": "#5E4A82", "recommendedUse": "Headings, trim and depth", "share": 10 },
+      { "name": "Cream Sky", "hex": "#FBF7F0", "recommendedUse": "Paper, ceilings and white space", "share": 28 },
+      { "name": "Dry Straw", "hex": "#D9C79A", "recommendedUse": "Baskets, wood and small warm notes", "share": 12 }
+    ],
+    "whyItWorks": "Straw yellow and violet are complementary, so a little of one makes the other look richer. Because both are pale and dusty here, the contrast stays gentle.",
+    "balance": "Give Lilac Haze and Cream Sky most of the area. Use Dry Straw as a material, such as cane or linen, rather than as flat paint.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Cream walls, lilac bedding and a cane lampshade. Add Dusk Violet in one cushion or a framed print."
+      },
+      {
+        "title": "Bath and candle labels",
+        "description": "Dusk Violet type on Cream Sky with a Field Lavender band is clear and recognizable."
+      },
+      {
+        "title": "Journal or planner pages",
+        "description": "Use Lilac Haze for boxes and Dry Straw for highlights on key dates."
+      }
+    ],
+    "mistakes": [
+      "Choosing a pink-based lilac for walls and a blue-based one for bedding. Compare undertones side by side.",
+      "Relying on Field Lavender for small text, where it is too light on cream."
+    ],
+    "alternative": "Swap Dry Straw for sage if you want a cooler, more botanical mood.",
+    "relatedPalettes": [
+      "soft-girl-aesthetic",
+      "cottagecore-garden",
+      "blue-coastal-wedding"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "dusty-rose",
+    "slug": "dusty-rose",
+    "title": "Dusty Rose",
+    "scene": "florals",
+    "categories": [
+      "aesthetic",
+      "bedroom",
+      "fashion",
+      "pastel"
+    ],
+    "mood": [
+      "romantic",
+      "gentle",
+      "nostalgic"
+    ],
+    "tags": [
+      "dusty rose",
+      "mauve",
+      "pink",
+      "vintage"
+    ],
+    "season": [
+      "spring",
+      "autumn"
+    ],
+    "room": [
+      "bedroom"
+    ],
+    "description": "Muted rose and mauve with parchment and a deep fig, for a grown-up take on pink.",
+    "introduction": "Dusty rose looks mature because grey has been mixed into the pink. Each color here keeps some of that grey, from the palest petal to the fig used for contrast.",
+    "colors": [
+      { "name": "Faded Petal", "hex": "#EBD3CF", "recommendedUse": "Walls, soft backgrounds and lining", "share": 28 },
+      { "name": "Dusty Rose", "hex": "#C99A9A", "recommendedUse": "Upholstery, dresses and lead panels", "share": 24 },
+      { "name": "Antique Mauve", "hex": "#9B6B74", "recommendedUse": "Secondary accents and borders", "share": 13 },
+      { "name": "Fig Skin", "hex": "#54343F", "recommendedUse": "Text, velvet and dark detail", "share": 8 },
+      { "name": "Parchment", "hex": "#F6EFE6", "recommendedUse": "Paper, trim and white space", "share": 27 }
+    ],
+    "whyItWorks": "The four pinks form one family that gets darker and slightly cooler at each step. Parchment adds the yellow warmth that stops the greyed pinks from looking tired.",
+    "balance": "Dusty Rose is strong enough to lead when it sits next to Parchment. Fig Skin replaces black for a softer edge.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Faded Petal walls with Dusty Rose velvet cushions and a dark fig throw at the foot of the bed."
+      },
+      {
+        "title": "Knitwear and layering",
+        "description": "Wear a rose knit with parchment trousers and a mauve bag, then ground it with fig boots."
+      },
+      {
+        "title": "Portfolio or blog",
+        "description": "Fig headings on Parchment, with Faded Petal behind quotes and captions."
+      }
+    ],
+    "mistakes": [
+      "Pairing with cool grey floors without a warm neutral between them, which makes the pink look flat.",
+      "Using bright silver hardware. Aged brass or black iron suits the muted tone."
+    ],
+    "alternative": "For a fresher look, replace Antique Mauve with sage green.",
+    "relatedPalettes": [
+      "blush-pink-wedding",
+      "cherry-blossom",
+      "vanilla-cream"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "sunset-peach",
+    "slug": "sunset-peach",
+    "title": "Sunset Peach",
+    "scene": "sunset",
+    "categories": [
+      "aesthetic",
+      "seasonal",
+      "branding",
+      "pastel"
+    ],
+    "mood": [
+      "optimistic",
+      "warm",
+      "playful"
+    ],
+    "tags": [
+      "peach",
+      "coral",
+      "sunset",
+      "summer"
+    ],
+    "season": [
+      "summer"
+    ],
+    "description": "Peach, apricot and coral fading into a lilac horizon, like the last ten minutes of sun.",
+    "introduction": "A summer sunset is a gradient rather than a set of separate colors. These six work the same way: placed in order, they fade from warm light to cool dusk.",
+    "colors": [
+      { "name": "First Glow", "hex": "#FFE8D2", "recommendedUse": "Backgrounds and large light areas", "share": 30 },
+      { "name": "Ripe Peach", "hex": "#FFBE98", "recommendedUse": "Lead panels and illustrations", "share": 24 },
+      { "name": "Apricot Fizz", "hex": "#F99B6C", "recommendedUse": "Buttons, badges and highlights", "share": 14 },
+      { "name": "Coral Horizon", "hex": "#E8706A", "recommendedUse": "Strong accents and headlines at large size", "share": 10 },
+      { "name": "Lilac Dusk", "hex": "#B79AC0", "recommendedUse": "Cool contrast and secondary shapes", "share": 12 },
+      { "name": "Night Harbor", "hex": "#43375B", "recommendedUse": "Text and deep backgrounds", "share": 10 }
+    ],
+    "whyItWorks": "The first four colors step evenly from yellow-orange to pink-red, so gradients between them stay clean. Lilac Dusk and Night Harbor supply the cool side that a real sky would have.",
+    "balance": "Lead with First Glow and Ripe Peach. Coral and apricot are similar in weight, so choose one for actions and the other for decoration.",
+    "usageIdeas": [
+      {
+        "title": "Instagram templates",
+        "description": "Fade First Glow into Ripe Peach for backgrounds and set captions in Night Harbor."
+      },
+      {
+        "title": "Summer event poster",
+        "description": "Use the full gradient as a sky with a Night Harbor skyline and lettering."
+      },
+      {
+        "title": "App onboarding",
+        "description": "Assign one color per screen and keep the text color constant."
+      }
+    ],
+    "mistakes": [
+      "Putting white text on peach or apricot. Both are too light, so use Night Harbor.",
+      "Running the gradient straight from coral to navy, which passes through a muddy brown. Go through lilac."
+    ],
+    "alternative": "Remove Lilac Dusk and add sand if you prefer a beach mood to an evening one.",
+    "relatedPalettes": [
+      "desert-sunset",
+      "soft-girl-aesthetic",
+      "cherry-blossom"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "ocean-breeze",
+    "slug": "ocean-breeze",
+    "title": "Ocean Breeze",
+    "scene": "waves",
+    "categories": [
+      "nature",
+      "bathroom",
+      "branding",
+      "living-room"
+    ],
+    "mood": [
+      "fresh",
+      "clear",
+      "relaxed"
+    ],
+    "tags": [
+      "ocean",
+      "blue",
+      "coastal",
+      "aqua"
+    ],
+    "season": [
+      "summer"
+    ],
+    "room": [
+      "bathroom",
+      "living-room"
+    ],
+    "description": "Deep current blue, clear aqua and sea foam with a strip of dry sand.",
+    "introduction": "This is an open-water palette rather than a tropical one: more wind than palm trees, with a proper deep blue and only a small amount of sand.",
+    "colors": [
+      { "name": "Deep Current", "hex": "#1D4E6B", "recommendedUse": "Headings, cabinetry and dark sections", "share": 15 },
+      { "name": "Open Water", "hex": "#3F88A8", "recommendedUse": "Buttons, tile and secondary panels", "share": 20 },
+      { "name": "Clear Aqua", "hex": "#93CBD3", "recommendedUse": "Illustration, towels and highlights", "share": 17 },
+      { "name": "Sea Foam", "hex": "#E3F1EF", "recommendedUse": "Main background and walls", "share": 33 },
+      { "name": "Dry Sand", "hex": "#E5D6BC", "recommendedUse": "Wood, rope, woven rugs and warmth", "share": 15 }
+    ],
+    "whyItWorks": "The blues move along a narrow hue range and get steadily lighter, the way water does near the shore. Dry Sand is their warm opposite and gives the eye somewhere to rest.",
+    "balance": "Sea Foam should be the largest color. Use Deep Current wherever you need clear structure or readable text.",
+    "usageIdeas": [
+      {
+        "title": "Bathroom",
+        "description": "Sea Foam walls, Open Water tile in the shower and a sand-colored bath mat or stool."
+      },
+      {
+        "title": "Clinic or travel website",
+        "description": "Deep Current headings and Open Water buttons on Sea Foam feel clear without looking corporate."
+      },
+      {
+        "title": "Beach-house living room",
+        "description": "Keep upholstery sandy and bring the blues in through art, cushions and one painted cabinet."
+      }
+    ],
+    "mistakes": [
+      "Adding anchors, stripes and ropes on top of the palette. The colors already say coastal.",
+      "Choosing a pink-toned beige in place of Dry Sand, which clashes with the green in the aqua."
+    ],
+    "alternative": "For a moodier version, reverse it: Deep Current walls with Sea Foam trim.",
+    "relatedPalettes": [
+      "blue-coastal-wedding",
+      "monsoon-backwaters",
+      "scandinavian-neutral"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "dark-academia",
+    "slug": "dark-academia",
+    "title": "Dark Academia",
+    "scene": "books",
+    "categories": [
+      "aesthetic",
+      "fashion",
+      "living-room",
+      "branding"
+    ],
+    "mood": [
+      "studious",
+      "moody",
+      "nostalgic"
+    ],
+    "tags": [
+      "library",
+      "vintage",
+      "brown",
+      "academic"
+    ],
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "room": [
+      "living-room"
+    ],
+    "description": "Oxblood, library green and aged paper for candlelit reading rooms.",
+    "introduction": "Think of a university library after closing: green lamps, leather spines and paper that has yellowed with age. The palette is dark on purpose, with paper as the only bright surface.",
+    "colors": [
+      { "name": "Ink Black", "hex": "#1F1A17", "recommendedUse": "Text, frames and deep backgrounds", "share": 18 },
+      { "name": "Walnut Shelf", "hex": "#4B3425", "recommendedUse": "Furniture, leather and large dark panels", "share": 25 },
+      { "name": "Library Green", "hex": "#2F4236", "recommendedUse": "Walls, blazers and secondary blocks", "share": 20 },
+      { "name": "Oxblood Spine", "hex": "#6B2A2A", "recommendedUse": "Ties, borders and small rich accents", "share": 10 },
+      { "name": "Brass Lamp", "hex": "#B08D4C", "recommendedUse": "Metal, rules and ornament", "share": 7 },
+      { "name": "Aged Paper", "hex": "#E8DCC3", "recommendedUse": "Page background, lampshades and relief", "share": 20 }
+    ],
+    "whyItWorks": "Green and oxblood are opposites, but at this darkness they read as rich neutrals. Brass and paper share a yellow undertone that suggests lamplight across the whole set.",
+    "balance": "Choose one dark color for the largest area. Aged Paper needs to appear often enough to keep the scheme legible.",
+    "usageIdeas": [
+      {
+        "title": "Reading corner",
+        "description": "Library Green walls, a walnut bookcase and a brass lamp with a paper-colored shade."
+      },
+      {
+        "title": "Autumn outfit",
+        "description": "Walnut trousers, a green blazer and an oxblood knit or scarf."
+      },
+      {
+        "title": "Book cover or newsletter",
+        "description": "Ink Black type on Aged Paper with a thin Brass Lamp rule and an oxblood initial."
+      }
+    ],
+    "mistakes": [
+      "Lighting the room with one cool ceiling light. This scheme needs several warm lamps.",
+      "Setting brass-colored text on paper. Keep brass for lines and ornament."
+    ],
+    "alternative": "If the room is small, paint the walls Aged Paper and move the dark colors to furniture.",
+    "relatedPalettes": [
+      "vintage-coffee",
+      "midnight-elegance",
+      "mocha-brown"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "cottagecore-garden",
+    "slug": "cottagecore-garden",
+    "title": "Cottagecore Garden",
+    "scene": "florals",
+    "categories": [
+      "aesthetic",
+      "nature",
+      "kitchen",
+      "seasonal"
+    ],
+    "mood": [
+      "cheerful",
+      "homely",
+      "nostalgic"
+    ],
+    "tags": [
+      "garden",
+      "floral",
+      "gingham",
+      "wildflower"
+    ],
+    "season": [
+      "spring",
+      "summer"
+    ],
+    "room": [
+      "kitchen"
+    ],
+    "description": "Foxglove pink, butter yellow and garden green on fresh cream.",
+    "introduction": "A cottage border is planted for abundance rather than matching. This palette allows pink, yellow, blue and green together, and holds them with cream and a single leafy anchor.",
+    "colors": [
+      { "name": "Fresh Cream", "hex": "#FBF5E4", "recommendedUse": "Walls, linen and page background", "share": 34 },
+      { "name": "Butter Churn", "hex": "#F2D98B", "recommendedUse": "Curtains, highlights and warm panels", "share": 16 },
+      { "name": "Foxglove", "hex": "#D98BA0", "recommendedUse": "Florals, trims and friendly accents", "share": 14 },
+      { "name": "Cornflower Sky", "hex": "#9DB7D9", "recommendedUse": "China, ribbon and cool contrast", "share": 12 },
+      { "name": "Garden Gate", "hex": "#6F8F5F", "recommendedUse": "Cabinets, stems and secondary blocks", "share": 16 },
+      { "name": "Bramble Stem", "hex": "#46503A", "recommendedUse": "Text and small dark detail", "share": 8 }
+    ],
+    "whyItWorks": "The pink, yellow and blue are spaced around the wheel, which usually looks loud. They work here because each one has been softened to a similar strength and rests on the same cream.",
+    "balance": "Let Fresh Cream take a third of the design, then pick one flower color to repeat most. The others can appear once or twice.",
+    "usageIdeas": [
+      {
+        "title": "Kitchen",
+        "description": "Garden Gate cabinets, cream walls and a butter-yellow blind. Add patterned china for the pink and blue."
+      },
+      {
+        "title": "Handmade labels",
+        "description": "Bramble Stem lettering on cream with a small floral corner."
+      },
+      {
+        "title": "Garden party",
+        "description": "Mix cornflower napkins with foxglove stems in jugs and keep the tablecloth plain."
+      }
+    ],
+    "mistakes": [
+      "Combining several busy patterns at the same scale. Mix one large print with one small check.",
+      "Using pure white, which makes the butter yellow look stained."
+    ],
+    "alternative": "For a calmer room, keep the cream, green and yellow and drop the pink and blue.",
+    "relatedPalettes": [
+      "lavender-dreams",
+      "sage-green-serenity",
+      "cherry-blossom"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "vintage-coffee",
+    "slug": "vintage-coffee",
+    "title": "Vintage Coffee",
+    "scene": "cup",
+    "categories": [
+      "branding",
+      "kitchen",
+      "aesthetic",
+      "earth-tones"
+    ],
+    "mood": [
+      "cozy",
+      "nostalgic",
+      "crafted"
+    ],
+    "tags": [
+      "coffee",
+      "cafe",
+      "retro",
+      "brown"
+    ],
+    "season": [
+      "autumn"
+    ],
+    "room": [
+      "kitchen"
+    ],
+    "description": "Roasted bean, caramel crema and enamel teal from an old neighbourhood café.",
+    "introduction": "Older cafés rarely use brown alone. There is usually an enamel sign, a painted counter or a tin in a faded blue-green, and that one cool color makes the coffee tones look warmer.",
+    "colors": [
+      { "name": "Dark Roast", "hex": "#3A261C", "recommendedUse": "Text, signage and dark panels", "share": 20 },
+      { "name": "Roasted Bean", "hex": "#6E4630", "recommendedUse": "Wood, leather and packaging", "share": 22 },
+      { "name": "Caramel Crema", "hex": "#C08A55", "recommendedUse": "Highlights and secondary blocks", "share": 15 },
+      { "name": "Steamed Milk", "hex": "#F3E7D5", "recommendedUse": "Menus, walls and page background", "share": 33 },
+      { "name": "Enamel Teal", "hex": "#5C8480", "recommendedUse": "Counters, tins and one cool accent", "share": 10 }
+    ],
+    "whyItWorks": "Three of the browns share an orange base and simply change in depth. Enamel Teal is the near-opposite of that orange, so a small area looks crisp and slightly retro.",
+    "balance": "Keep teal to roughly a tenth. Steamed Milk needs enough space to stop the browns closing in.",
+    "usageIdeas": [
+      {
+        "title": "Café identity",
+        "description": "Dark Roast wordmark on Steamed Milk, with teal for takeaway cups or a loyalty card."
+      },
+      {
+        "title": "Kitchen shelf",
+        "description": "Walnut shelves, cream walls and a few teal enamel mugs."
+      },
+      {
+        "title": "Menu design",
+        "description": "Use caramel for section dividers and Dark Roast for all prices and descriptions."
+      }
+    ],
+    "mistakes": [
+      "Using caramel for small print on cream, where it fades.",
+      "Distressing everything. One worn texture is enough to suggest age."
+    ],
+    "alternative": "Replace teal with oxblood for a richer, more evening-focused bar.",
+    "relatedPalettes": [
+      "mocha-brown",
+      "dark-academia",
+      "spice-market"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "soft-girl-aesthetic",
+    "slug": "soft-girl-aesthetic",
+    "title": "Soft Girl Aesthetic",
+    "scene": "clouds",
+    "categories": [
+      "aesthetic",
+      "pastel",
+      "fashion"
+    ],
+    "mood": [
+      "sweet",
+      "playful",
+      "dreamy"
+    ],
+    "tags": [
+      "soft girl",
+      "kawaii",
+      "pastel pink",
+      "baby blue"
+    ],
+    "season": [
+      "spring"
+    ],
+    "description": "Ballet pink, baby blue and lemon chiffon with a cherry-gloss accent.",
+    "introduction": "Sweet pastels can drift into nursery colors. A single glossy cherry tone and a proper cocoa for text give this set a clear point of view.",
+    "colors": [
+      { "name": "Cloud Milk", "hex": "#FFF9F6", "recommendedUse": "Background and breathing space", "share": 32 },
+      { "name": "Ballet Pink", "hex": "#FBD0DC", "recommendedUse": "Lead panels, knitwear and stickers", "share": 26 },
+      { "name": "Baby Blue", "hex": "#C5DFF5", "recommendedUse": "Secondary panels and denim tones", "share": 16 },
+      { "name": "Lemon Chiffon", "hex": "#FFF1B8", "recommendedUse": "Highlights and small shapes", "share": 10 },
+      { "name": "Cherry Gloss", "hex": "#D9486E", "recommendedUse": "Hearts, buttons and one bold detail", "share": 8 },
+      { "name": "Warm Cocoa", "hex": "#5B3A3E", "recommendedUse": "Text and outlines", "share": 8 }
+    ],
+    "whyItWorks": "The pastels are almost equal in lightness, so they sit together like sweets in a jar. Cherry Gloss is a deeper version of the pink, which makes it feel related rather than added on.",
+    "balance": "Pink leads, blue supports and lemon appears in dots. If cherry shows up more than two or three times per layout, it stops being special.",
+    "usageIdeas": [
+      {
+        "title": "Phone wallpaper and widgets",
+        "description": "Use Cloud Milk for backgrounds, pink for tiles and cherry for a single icon."
+      },
+      {
+        "title": "Everyday outfit",
+        "description": "A pink cardigan, pale denim and a cherry lip or hair clip."
+      },
+      {
+        "title": "Story templates",
+        "description": "Cocoa text on Ballet Pink, with lemon stars or underline marks."
+      }
+    ],
+    "mistakes": [
+      "Writing in pink on white. Use Warm Cocoa for anything people need to read.",
+      "Adding a mint, a lilac and a peach as well. More pastels make the look less distinct."
+    ],
+    "alternative": "Swap Baby Blue for lilac to move towards a dreamier, evening version.",
+    "relatedPalettes": [
+      "cherry-blossom",
+      "lavender-dreams",
+      "sunset-peach"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "vanilla-cream",
+    "slug": "vanilla-cream",
+    "title": "Vanilla Cream",
+    "scene": "still",
+    "categories": [
+      "aesthetic",
+      "bedroom",
+      "bathroom",
+      "fashion",
+      "living-room"
+    ],
+    "mood": [
+      "soft",
+      "quiet",
+      "clean"
+    ],
+    "tags": [
+      "vanilla",
+      "cream",
+      "neutral",
+      "minimal"
+    ],
+    "season": [
+      "spring",
+      "winter"
+    ],
+    "room": [
+      "bedroom",
+      "bathroom",
+      "living-room"
+    ],
+    "description": "Five warm creams and biscuit tones for soft, low-contrast rooms and outfits.",
+    "introduction": "An all-cream scheme succeeds or fails on undertone. Every color here leans yellow rather than pink or grey, so layers look intentional instead of mismatched.",
+    "colors": [
+      { "name": "Whipped Vanilla", "hex": "#FCF8EE", "recommendedUse": "Ceilings, trim and page background", "share": 30 },
+      { "name": "Custard Cream", "hex": "#F3E8CF", "recommendedUse": "Walls and large soft areas", "share": 28 },
+      { "name": "Shortbread", "hex": "#E3CFA9", "recommendedUse": "Knitwear, linen and panels", "share": 20 },
+      { "name": "Toasted Oat", "hex": "#BFA27A", "recommendedUse": "Wood, rattan and mid-tone contrast", "share": 14 },
+      { "name": "Vanilla Pod", "hex": "#5C4836", "recommendedUse": "Text, handles and fine dark lines", "share": 8 }
+    ],
+    "whyItWorks": "This is a single-hue palette, so interest comes from lightness and texture instead of color contrast. Vanilla Pod gives edges and text enough weight to be seen.",
+    "balance": "Layer the first three generously. A few touches of Vanilla Pod keep the scheme from looking washed out.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Custard Cream walls, vanilla bedding and a shortbread throw in a chunky knit."
+      },
+      {
+        "title": "Capsule wardrobe",
+        "description": "Combine an ivory shirt, oat trousers and a dark brown belt so there is one clear contrast."
+      },
+      {
+        "title": "Candle or bakery packaging",
+        "description": "Vanilla Pod type on Whipped Vanilla with an embossed shortbread band."
+      }
+    ],
+    "mistakes": [
+      "Mixing in blue-based white. It makes the creams look yellowed.",
+      "Keeping every surface smooth. Without linen, wood or wool the scheme looks unfinished."
+    ],
+    "alternative": "Add a muted sage or dusty rose if you want one gentle color.",
+    "relatedPalettes": [
+      "scandinavian-neutral",
+      "champagne-luxury",
+      "dusty-rose"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "mocha-brown",
+    "slug": "mocha-brown",
+    "title": "Mocha Brown",
+    "scene": "living",
+    "categories": [
+      "living-room",
+      "fashion",
+      "earth-tones",
+      "bedroom",
+      "branding"
+    ],
+    "mood": [
+      "cozy",
+      "confident",
+      "grounded"
+    ],
+    "tags": [
+      "mocha",
+      "chocolate",
+      "brown",
+      "neutral"
+    ],
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "room": [
+      "living-room",
+      "bedroom"
+    ],
+    "description": "Velvety mocha and cocoa layered with latte, almond milk and a cool stone grey.",
+    "introduction": "Brown feels current when it is treated as the main color rather than as wood. This set goes from almond milk to cocoa in smooth steps, with one stone grey to keep it fresh.",
+    "colors": [
+      { "name": "Cocoa Velvet", "hex": "#40291F", "recommendedUse": "Velvet, text and dark accents", "share": 15 },
+      { "name": "Mocha Mousse", "hex": "#7F5B4A", "recommendedUse": "Sofas, coats and lead panels", "share": 27 },
+      { "name": "Latte Foam", "hex": "#C4A48E", "recommendedUse": "Rugs, knitwear and mid-tones", "share": 20 },
+      { "name": "Almond Milk", "hex": "#F0E5DA", "recommendedUse": "Walls and page background", "share": 28 },
+      { "name": "Cool Stone", "hex": "#A7A29B", "recommendedUse": "Metal, stone and quiet contrast", "share": 10 }
+    ],
+    "whyItWorks": "These browns lean slightly red, which makes them feel soft and warm. Cool Stone has almost no color of its own, so it sharpens the browns without introducing a new hue.",
+    "balance": "Mocha Mousse can cover a large area if Almond Milk sits beside it. Save Cocoa Velvet for depth.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "A mocha sofa on a latte rug, almond walls and a stone-topped table."
+      },
+      {
+        "title": "Winter wardrobe",
+        "description": "A cocoa coat over a latte knit and stone-grey trousers."
+      },
+      {
+        "title": "Beauty branding",
+        "description": "Almond Milk cartons with cocoa lettering look warm and premium without gold."
+      }
+    ],
+    "mistakes": [
+      "Combining red-based mocha with yellow-based oak. Choose walnut or a neutral ash.",
+      "Matching every item to the same brown. Aim for at least three clear steps of lightness."
+    ],
+    "alternative": "Add one small terracotta or burgundy accent if the scheme needs more energy.",
+    "relatedPalettes": [
+      "vintage-coffee",
+      "vanilla-cream",
+      "dark-academia"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "emerald-and-gold",
+    "slug": "emerald-and-gold",
+    "title": "Emerald and Gold",
+    "scene": "deco",
+    "categories": [
+      "luxury",
+      "wedding",
+      "branding",
+      "fashion"
+    ],
+    "mood": [
+      "opulent",
+      "confident",
+      "festive"
+    ],
+    "tags": [
+      "emerald",
+      "gold",
+      "jewel tones",
+      "art deco"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "wedding",
+      "gala"
+    ],
+    "description": "Jewel emerald and brushed gold set against ivory and a near-black green.",
+    "introduction": "Emerald and gold can look theatrical if both are bright. Here the green is deep and the gold is brushed, so the pair feels like jewellery rather than decoration.",
+    "colors": [
+      { "name": "Emerald Cut", "hex": "#0B5D4B", "recommendedUse": "Lead panels, velvet and gowns", "share": 30 },
+      { "name": "Midnight Fern", "hex": "#06302A", "recommendedUse": "Dark backgrounds and text", "share": 20 },
+      { "name": "Brushed Gold", "hex": "#C5A253", "recommendedUse": "Foil, metal, lines and monograms", "share": 12 },
+      { "name": "Pale Gilt", "hex": "#EAD9A6", "recommendedUse": "Soft highlights and candles", "share": 10 },
+      { "name": "Ivory Silk", "hex": "#F8F3E6", "recommendedUse": "Paper, linen and relief", "share": 28 }
+    ],
+    "whyItWorks": "A cool blue-green makes yellow metal look warmer than it would on black. The two golds and the ivory share an undertone, so highlights move smoothly from metal to paper.",
+    "balance": "Emerald leads and ivory balances it. Gold is most convincing as a line, an edge or a letter, not a filled block.",
+    "usageIdeas": [
+      {
+        "title": "Evening wedding",
+        "description": "Emerald velvet table runners, ivory plates and gold cutlery under low, warm light."
+      },
+      {
+        "title": "Hotel or jewellery branding",
+        "description": "Gold foil monogram on Midnight Fern, with Ivory Silk for longer text."
+      },
+      {
+        "title": "Formal outfit",
+        "description": "An emerald gown with one gold accessory and ivory flowers."
+      }
+    ],
+    "mistakes": [
+      "Reproducing gold as a flat mustard in print. Use foil, or choose Pale Gilt when foil is not possible.",
+      "Adding red. The result is hard to separate from Christmas."
+    ],
+    "alternative": "Replace Ivory Silk with blush to soften the look for a daytime event.",
+    "relatedPalettes": [
+      "midnight-elegance",
+      "champagne-luxury",
+      "sage-green-wedding"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "champagne-luxury",
+    "slug": "champagne-luxury",
+    "title": "Champagne Luxury",
+    "scene": "deco",
+    "categories": [
+      "luxury",
+      "wedding",
+      "bathroom",
+      "fashion"
+    ],
+    "mood": [
+      "elegant",
+      "polished",
+      "celebratory"
+    ],
+    "tags": [
+      "champagne",
+      "gold",
+      "neutral",
+      "glamour"
+    ],
+    "season": [
+      "winter"
+    ],
+    "room": [
+      "bathroom"
+    ],
+    "occasion": [
+      "wedding",
+      "anniversary"
+    ],
+    "description": "Champagne, pearl and rose gold with a soft espresso in place of black.",
+    "introduction": "Champagne is a color that depends on light. These tones stay close together so that satin, glass and polished stone can provide the contrast.",
+    "colors": [
+      { "name": "Pearl White", "hex": "#FAF6F0", "recommendedUse": "Walls, dresses and page background", "share": 32 },
+      { "name": "Champagne Fizz", "hex": "#EEDFC6", "recommendedUse": "Satin, linen and soft panels", "share": 28 },
+      { "name": "Golden Pour", "hex": "#D3B482", "recommendedUse": "Metal, trims and borders", "share": 15 },
+      { "name": "Rose Gold", "hex": "#C99583", "recommendedUse": "Accents, florals and foil", "share": 11 },
+      { "name": "Smoked Quartz", "hex": "#8D7B6E", "recommendedUse": "Stone, secondary text at large size", "share": 7 },
+      { "name": "Espresso Satin", "hex": "#3E302A", "recommendedUse": "Text and fine dark detail", "share": 7 }
+    ],
+    "whyItWorks": "The colors run from white to gold with very little change in hue, which reads as calm and expensive. Rose Gold shifts the set slightly towards pink, so it flatters skin and flowers.",
+    "balance": "Pearl and champagne should cover well over half. Use the two metals as finishes instead of paint.",
+    "usageIdeas": [
+      {
+        "title": "Reception styling",
+        "description": "Champagne satin cloths, pearl candles and rose-gold rims on the glassware."
+      },
+      {
+        "title": "Bathroom",
+        "description": "Warm marble, pearl walls and brushed gold taps with a smoked-quartz floor."
+      },
+      {
+        "title": "Anniversary stationery",
+        "description": "Espresso Satin lettering on Pearl White with a fine golden border."
+      }
+    ],
+    "mistakes": [
+      "Mixing chrome with both golds. Limit the scheme to one or two metal finishes.",
+      "Printing champagne on uncoated stock without a test, since it can turn plain beige."
+    ],
+    "alternative": "Introduce dusty blue for a cooler and more formal version.",
+    "relatedPalettes": [
+      "emerald-and-gold",
+      "blush-pink-wedding",
+      "vanilla-cream"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "scandinavian-neutral",
+    "slug": "scandinavian-neutral",
+    "title": "Scandinavian Neutral",
+    "scene": "living",
+    "categories": [
+      "living-room",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "mood": [
+      "airy",
+      "practical",
+      "calm"
+    ],
+    "tags": [
+      "scandinavian",
+      "hygge",
+      "white",
+      "birch"
+    ],
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "room": [
+      "living-room",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "description": "Snow white, pale birch and wool grey with one confident fjord blue.",
+    "introduction": "Nordic rooms are planned around scarce daylight. Pale walls reflect it, birch and wool warm it up, and a single deeper color keeps the space from feeling empty.",
+    "colors": [
+      { "name": "Snow Light", "hex": "#F7F7F4", "recommendedUse": "Walls, ceilings and page background", "share": 38 },
+      { "name": "Birch Ply", "hex": "#E0CDB0", "recommendedUse": "Floors, furniture and warm panels", "share": 24 },
+      { "name": "Wool Grey", "hex": "#C3C4C0", "recommendedUse": "Sofas, rugs and secondary areas", "share": 20 },
+      { "name": "Fjord Blue", "hex": "#54708A", "recommendedUse": "One feature piece, buttons or art", "share": 10 },
+      { "name": "Charcoal Knit", "hex": "#3A3D40", "recommendedUse": "Text, lamps and thin outlines", "share": 8 }
+    ],
+    "whyItWorks": "Birch is the only warm color, so it reads as sunlight. Fjord Blue contrasts with that warmth, and because it is greyed it still belongs with the wool and charcoal.",
+    "balance": "Keep walls light and floors warm. Fjord Blue works best on one object rather than spread around the room.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "White walls, a birch floor, a grey sofa and one blue armchair."
+      },
+      {
+        "title": "Kitchen",
+        "description": "Snow Light cabinets with birch worktops and charcoal handles."
+      },
+      {
+        "title": "Portfolio website",
+        "description": "Charcoal text on Snow Light with Fjord Blue links and generous spacing."
+      }
+    ],
+    "mistakes": [
+      "Choosing a stark blue-white for walls, which looks harsh in winter light.",
+      "Leaving out texture. Wool, linen and wood grain do the work that color does elsewhere."
+    ],
+    "alternative": "Swap Fjord Blue for muted moss if the room faces north and already feels cool.",
+    "relatedPalettes": [
+      "japandi-home",
+      "vanilla-cream",
+      "frosted-pine"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "japandi-home",
+    "slug": "japandi-home",
+    "title": "Japandi Home",
+    "scene": "living",
+    "categories": [
+      "living-room",
+      "bedroom",
+      "kitchen",
+      "earth-tones"
+    ],
+    "mood": [
+      "mindful",
+      "grounded",
+      "minimal"
+    ],
+    "tags": [
+      "japandi",
+      "wabi-sabi",
+      "minimal",
+      "wood"
+    ],
+    "season": [
+      "autumn"
+    ],
+    "room": [
+      "living-room",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": "Rice paper, tatami and smoked oak with charcoal ink and a quiet moss.",
+    "introduction": "Japandi combines Nordic comfort with Japanese restraint. It is darker and earthier than a purely Scandinavian scheme, with ink-like lines and fewer, better objects.",
+    "colors": [
+      { "name": "Rice Paper", "hex": "#F2EDE2", "recommendedUse": "Walls, screens and page background", "share": 34 },
+      { "name": "Tatami", "hex": "#CFC09B", "recommendedUse": "Rugs, blinds and natural fiber", "share": 20 },
+      { "name": "Smoked Oak", "hex": "#8A6B4F", "recommendedUse": "Low furniture, shelving and frames", "share": 20 },
+      { "name": "Moss Stone", "hex": "#7B8068", "recommendedUse": "Ceramics, textiles and quiet color", "share": 14 },
+      { "name": "Sumi Ink", "hex": "#2B2A28", "recommendedUse": "Lines, text and black metal", "share": 12 }
+    ],
+    "whyItWorks": "Every color could be a raw material: paper, straw, wood, stone and ink. Because none is very saturated, shape and shadow become the main interest.",
+    "balance": "Rice Paper leads and wood follows. Sumi Ink is strongest as a thin line, such as a frame, a lamp stem or a table leg.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "A low smoked-oak table on a tatami-colored rug, with one moss ceramic and plenty of empty space."
+      },
+      {
+        "title": "Bedroom",
+        "description": "Rice Paper walls, a platform bed and linen in two neutral tones."
+      },
+      {
+        "title": "Studio identity",
+        "description": "Sumi Ink type on Rice Paper with wide margins and one moss stamp."
+      }
+    ],
+    "mistakes": [
+      "Filling the shelves. The scheme relies on empty space as much as on color.",
+      "Mixing more than two wood tones, which looks accidental against such plain walls."
+    ],
+    "alternative": "For a lighter home, exchange Smoked Oak for pale ash and reduce the ink.",
+    "relatedPalettes": [
+      "scandinavian-neutral",
+      "sage-green-serenity",
+      "desert-sand"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "blush-pink-wedding",
+    "slug": "blush-pink-wedding",
+    "title": "Blush Pink Wedding",
+    "scene": "florals",
+    "categories": [
+      "wedding",
+      "pastel",
+      "luxury"
+    ],
+    "mood": [
+      "romantic",
+      "tender",
+      "elegant"
+    ],
+    "tags": [
+      "blush",
+      "bridesmaid",
+      "peony",
+      "spring wedding"
+    ],
+    "season": [
+      "spring",
+      "summer"
+    ],
+    "occasion": [
+      "wedding",
+      "engagement"
+    ],
+    "description": "Blush, peony and ballet ivory with eucalyptus and a soft antique gold.",
+    "introduction": "Blush suits weddings because it flatters most flowers and photographs softly. The eucalyptus and gold here give it enough structure to work across a whole day.",
+    "colors": [
+      { "name": "Ballet Ivory", "hex": "#FBF4EF", "recommendedUse": "Gowns, stationery and table linen", "share": 32 },
+      { "name": "Blush Veil", "hex": "#F4D6D2", "recommendedUse": "Bridesmaid dresses and napkins", "share": 27 },
+      { "name": "Peony Kiss", "hex": "#E3A5A8", "recommendedUse": "Bouquets and focal flowers", "share": 14 },
+      { "name": "Eucalyptus", "hex": "#9DAE9E", "recommendedUse": "Foliage, ribbon and place cards", "share": 12 },
+      { "name": "Antique Gold", "hex": "#C2A067", "recommendedUse": "Cutlery, frames and wax seals", "share": 8 },
+      { "name": "Mulberry Ink", "hex": "#6A3B48", "recommendedUse": "Invitation text and small dark detail", "share": 7 }
+    ],
+    "whyItWorks": "Eucalyptus is a greyed green, the gentle opposite of pink, so it freshens the flowers without a hard contrast. Mulberry Ink is a very dark pink and looks softer than black on the invitations.",
+    "balance": "Ivory and blush set the scene. Peony should appear mostly in real flowers, where its variation looks natural.",
+    "usageIdeas": [
+      {
+        "title": "Bridesmaids",
+        "description": "Choose dresses in two or three blush shades and unify them with matching eucalyptus bouquets."
+      },
+      {
+        "title": "Invitation suite",
+        "description": "Mulberry lettering on Ballet Ivory with a blush envelope and a gold seal."
+      },
+      {
+        "title": "Table setting",
+        "description": "Ivory linen, blush napkins and low peony arrangements between gold candlesticks."
+      }
+    ],
+    "mistakes": [
+      "Matching every pink exactly. Slight variation looks fuller in photographs.",
+      "Setting invitation text in blush or gold, which guests may struggle to read."
+    ],
+    "alternative": "Replace Antique Gold with silver and add pale blue for a cooler spring wedding.",
+    "relatedPalettes": [
+      "champagne-luxury",
+      "sage-green-wedding",
+      "dusty-rose"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "sage-green-wedding",
+    "slug": "sage-green-wedding",
+    "title": "Sage Green Wedding",
+    "scene": "botanical",
+    "categories": [
+      "wedding",
+      "nature",
+      "luxury"
+    ],
+    "mood": [
+      "natural",
+      "serene",
+      "elegant"
+    ],
+    "tags": [
+      "sage",
+      "garden wedding",
+      "greenery",
+      "olive"
+    ],
+    "season": [
+      "spring",
+      "summer"
+    ],
+    "occasion": [
+      "wedding"
+    ],
+    "description": "Sage, olive leaf and white rose with warm champagne for a garden ceremony.",
+    "introduction": "A greenery-led wedding lets foliage do what expensive flowers usually do. The sage here is cooler than an interior sage, so it sits cleanly beside white roses.",
+    "colors": [
+      { "name": "White Rose", "hex": "#FAFAF5", "recommendedUse": "Gowns, flowers and stationery", "share": 34 },
+      { "name": "Garden Sage", "hex": "#A9B8A2", "recommendedUse": "Bridesmaid dresses and table runners", "share": 27 },
+      { "name": "Olive Leaf", "hex": "#6C7B5B", "recommendedUse": "Garlands, menus and ribbon", "share": 14 },
+      { "name": "Champagne Toast", "hex": "#E6D5B8", "recommendedUse": "Linen, candles and envelopes", "share": 15 },
+      { "name": "Forest Vow", "hex": "#34453A", "recommendedUse": "Lettering, suits and signage", "share": 10 }
+    ],
+    "whyItWorks": "One hue in three strengths gives a natural, leafy depth. Champagne Toast adds candlelight warmth, which keeps white and green from looking clinical in photos.",
+    "balance": "White and sage should be close to equal. Forest Vow works well for suits, signs and any text.",
+    "usageIdeas": [
+      {
+        "title": "Bridesmaids",
+        "description": "Sage dresses with white bouquets, and olive ribbon trailing from the stems."
+      },
+      {
+        "title": "Table setting",
+        "description": "A eucalyptus or olive runner on bare wood, champagne napkins and white candles."
+      },
+      {
+        "title": "Stationery",
+        "description": "Forest Vow lettering on white with a watercolor leaf and a sage envelope."
+      }
+    ],
+    "mistakes": [
+      "Booking a lawn ceremony without contrast. Sage dresses can blend into grass, so use white flowers as separators.",
+      "Mixing blue-grey eucalyptus with yellow-green fern in the same arrangement."
+    ],
+    "alternative": "Add a soft terracotta for early autumn, or dusty blue for late spring.",
+    "relatedPalettes": [
+      "blush-pink-wedding",
+      "sage-green-serenity",
+      "emerald-and-gold"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "burgundy-wedding",
+    "slug": "burgundy-wedding",
+    "title": "Burgundy Wedding",
+    "scene": "florals",
+    "categories": [
+      "wedding",
+      "luxury",
+      "seasonal"
+    ],
+    "mood": [
+      "dramatic",
+      "romantic",
+      "intimate"
+    ],
+    "tags": [
+      "burgundy",
+      "wine",
+      "autumn wedding",
+      "velvet"
+    ],
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "occasion": [
+      "wedding"
+    ],
+    "description": "Wine, garnet and dried rose with candlelight cream and a touch of bronze.",
+    "introduction": "Burgundy suits the shorter days of autumn and winter, when candles replace sunlight. Dried rose and cream keep it romantic instead of heavy.",
+    "colors": [
+      { "name": "Burgundy Wine", "hex": "#5E1A2B", "recommendedUse": "Velvet, suits and lettering", "share": 25 },
+      { "name": "Garnet Dahlia", "hex": "#8E2F42", "recommendedUse": "Focal flowers and bridesmaid dresses", "share": 18 },
+      { "name": "Dried Rose", "hex": "#C9959A", "recommendedUse": "Secondary flowers and napkins", "share": 15 },
+      { "name": "Candle Cream", "hex": "#F7EEDF", "recommendedUse": "Linen, cake and stationery", "share": 30 },
+      { "name": "Aged Bronze", "hex": "#93704A", "recommendedUse": "Candlesticks, frames and foil", "share": 12 }
+    ],
+    "whyItWorks": "Burgundy, garnet and dried rose are the same red at three depths, so bouquets look layered. Bronze is warmer and quieter than bright gold and suits the darkness of the wine.",
+    "balance": "Balance every large area of burgundy with cream. If the venue is dark, let cream lead and keep wine for flowers and clothing.",
+    "usageIdeas": [
+      {
+        "title": "Bridal party",
+        "description": "Garnet dresses beside charcoal or burgundy suits, with bouquets in dried rose and cream."
+      },
+      {
+        "title": "Reception table",
+        "description": "Cream linen, burgundy velvet ribbon and clusters of bronze candlesticks."
+      },
+      {
+        "title": "Invitation",
+        "description": "Burgundy lettering on cream, or cream lettering on a burgundy card for the reverse."
+      }
+    ],
+    "mistakes": [
+      "Lighting the room with cool white LEDs, which turn burgundy brown.",
+      "Choosing burgundy napkins, flowers, chairs and drapes together. Two large uses are enough."
+    ],
+    "alternative": "Swap Dried Rose for dusty blue to make a sharper winter version.",
+    "relatedPalettes": [
+      "blush-pink-wedding",
+      "jaipur-rose",
+      "midnight-elegance"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "blue-coastal-wedding",
+    "slug": "blue-coastal-wedding",
+    "title": "Blue Coastal Wedding",
+    "scene": "waves",
+    "categories": [
+      "wedding",
+      "pastel",
+      "seasonal"
+    ],
+    "mood": [
+      "breezy",
+      "fresh",
+      "joyful"
+    ],
+    "tags": [
+      "dusty blue",
+      "beach wedding",
+      "navy",
+      "hydrangea"
+    ],
+    "season": [
+      "summer"
+    ],
+    "occasion": [
+      "wedding"
+    ],
+    "description": "Hydrangea and dusty blue with sailcloth white, shell pink and regatta navy.",
+    "introduction": "A seaside wedding needs blues that hold their own against a real sky. These are slightly dusty, with navy for definition and a shell pink so skin tones stay warm.",
+    "colors": [
+      { "name": "Sailcloth", "hex": "#FBFAF6", "recommendedUse": "Linen, gowns and stationery", "share": 34 },
+      { "name": "Hydrangea", "hex": "#B5C9E3", "recommendedUse": "Bridesmaid dresses and flowers", "share": 24 },
+      { "name": "Dusty Harbor", "hex": "#7F9BB8", "recommendedUse": "Napkins, ribbon and ties", "share": 16 },
+      { "name": "Regatta Navy", "hex": "#22395B", "recommendedUse": "Suits, lettering and signage", "share": 12 },
+      { "name": "Shell Pink", "hex": "#F1D9CF", "recommendedUse": "Secondary flowers and cake detail", "share": 14 }
+    ],
+    "whyItWorks": "The three blues form a clear light-to-dark ladder. Shell Pink sits on the warm side of the wheel, so a little of it brings life to a scheme that could otherwise feel cool.",
+    "balance": "Use white and Hydrangea most, then navy for anything that must be read or seen from a distance.",
+    "usageIdeas": [
+      {
+        "title": "Bridesmaids and suits",
+        "description": "Hydrangea dresses next to navy suits with Dusty Harbor ties."
+      },
+      {
+        "title": "Beach signage",
+        "description": "Regatta Navy lettering on Sailcloth stays readable in strong sunlight."
+      },
+      {
+        "title": "Table setting",
+        "description": "White linen, blue-rimmed plates and shell-pink roses with hydrangeas."
+      }
+    ],
+    "mistakes": [
+      "Relying on naturally blue flowers alone. Few exist, so plan ribbon, glass and linen as well.",
+      "Adding rope, anchors and shells to every item."
+    ],
+    "alternative": "For a sunset ceremony, trade Shell Pink for soft coral.",
+    "relatedPalettes": [
+      "ocean-breeze",
+      "blush-pink-wedding",
+      "lavender-dreams"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "desert-sand",
+    "slug": "desert-sand",
+    "title": "Desert Sand",
+    "scene": "dunes",
+    "categories": [
+      "earth-tones",
+      "living-room",
+      "bathroom",
+      "nature"
+    ],
+    "mood": [
+      "calm",
+      "minimal",
+      "warm"
+    ],
+    "tags": [
+      "sand",
+      "beige",
+      "dune",
+      "neutral"
+    ],
+    "season": [
+      "summer"
+    ],
+    "room": [
+      "living-room",
+      "bathroom"
+    ],
+    "description": "Pale dune, warm sand and camel with sun-bleached bone and a rock-shadow brown.",
+    "introduction": "This is the desert at midday rather than at sunset: no pink, no plum, only sand in different amounts of light.",
+    "colors": [
+      { "name": "Bleached Bone", "hex": "#F5EEDF", "recommendedUse": "Walls and page background", "share": 32 },
+      { "name": "Pale Dune", "hex": "#E6D3B1", "recommendedUse": "Plaster, linen and large panels", "share": 26 },
+      { "name": "Warm Sand", "hex": "#CFAE7F", "recommendedUse": "Rugs, stone and secondary areas", "share": 20 },
+      { "name": "Camel Hide", "hex": "#A67B4F", "recommendedUse": "Leather, wood and strong accents", "share": 13 },
+      { "name": "Rock Shadow", "hex": "#5D4632", "recommendedUse": "Text, metal and dark outlines", "share": 9 }
+    ],
+    "whyItWorks": "The five colors are close to one hue taken from light to dark, which mirrors how a dune looks as the light crosses it. The even steps make it easy to layer.",
+    "balance": "Bone and Pale Dune can wrap a whole room. Bring in Camel Hide as leather or wood to stop it feeling bland.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "Limewashed Pale Dune walls, a bone sofa and one camel leather chair."
+      },
+      {
+        "title": "Bathroom",
+        "description": "Sand-colored stone, bone plaster and dark bronze taps."
+      },
+      {
+        "title": "Architecture or travel site",
+        "description": "Rock Shadow text on Bleached Bone, with Warm Sand for dividers."
+      }
+    ],
+    "mistakes": [
+      "Using only smooth finishes. Sand tones need plaster, weave or grain to show variation.",
+      "Choosing beige with a pink base, which looks out of place next to camel."
+    ],
+    "alternative": "Add a dusty blue or cactus green accent if the room needs a focal point.",
+    "relatedPalettes": [
+      "desert-sunset",
+      "japandi-home",
+      "earthy-terracotta"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "forest-retreat",
+    "slug": "forest-retreat",
+    "title": "Forest Retreat",
+    "scene": "forest",
+    "categories": [
+      "nature",
+      "bedroom",
+      "living-room",
+      "branding"
+    ],
+    "mood": [
+      "grounded",
+      "protective",
+      "quiet"
+    ],
+    "tags": [
+      "forest",
+      "cabin",
+      "moss",
+      "dark green"
+    ],
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "room": [
+      "bedroom",
+      "living-room"
+    ],
+    "description": "Canopy green, moss and wet bark with morning fog and a bracken glow.",
+    "introduction": "A forest cabin feels sheltered because its colors are darkest around you and lightest in the clearing. The palette follows that idea, with fog used sparingly for light.",
+    "colors": [
+      { "name": "Canopy", "hex": "#24392E", "recommendedUse": "Dark walls, text and lead panels", "share": 25 },
+      { "name": "Deep Moss", "hex": "#56683F", "recommendedUse": "Upholstery and secondary blocks", "share": 20 },
+      { "name": "Lichen", "hex": "#A3AD8B", "recommendedUse": "Textiles and mid-tone panels", "share": 15 },
+      { "name": "Morning Fog", "hex": "#E4E7DE", "recommendedUse": "Bedding, trim and page background", "share": 25 },
+      { "name": "Wet Bark", "hex": "#54412F", "recommendedUse": "Timber, leather and flooring", "share": 10 },
+      { "name": "Bracken", "hex": "#B8743A", "recommendedUse": "Lamps, wool and small glowing accents", "share": 5 }
+    ],
+    "whyItWorks": "Greens and browns this dark are nearly neutral, so they can sit together without fighting. Bracken is the one saturated color and works like a lamp in a window.",
+    "balance": "Go dark on walls or furniture, then use Morning Fog for bedding and trim so the room keeps its shape.",
+    "usageIdeas": [
+      {
+        "title": "Bedroom",
+        "description": "Canopy walls and ceiling, fog-colored linen and a bracken wool blanket."
+      },
+      {
+        "title": "Cabin living room",
+        "description": "Bark timber, a moss sofa and warm lamps at low height."
+      },
+      {
+        "title": "Outdoor brand",
+        "description": "Canopy and Morning Fog for the logo, with Bracken for tags and calls to action."
+      }
+    ],
+    "mistakes": [
+      "Painting only one wall dark, which can look unfinished. This scheme suits a full wrap.",
+      "Using a bright white ceiling above Canopy walls. Try Morning Fog instead."
+    ],
+    "alternative": "For a lighter cabin, make Lichen the wall color and move Canopy to doors and trim.",
+    "relatedPalettes": [
+      "frosted-pine",
+      "monsoon-backwaters",
+      "sage-green-serenity"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "cherry-blossom",
+    "slug": "cherry-blossom",
+    "title": "Cherry Blossom",
+    "scene": "blossom",
+    "categories": [
+      "pastel",
+      "seasonal",
+      "nature",
+      "aesthetic"
+    ],
+    "mood": [
+      "delicate",
+      "hopeful",
+      "fresh"
+    ],
+    "tags": [
+      "sakura",
+      "spring",
+      "pink",
+      "japan"
+    ],
+    "season": [
+      "spring"
+    ],
+    "description": "Sakura pinks on a rain-washed sky with dark branch brown and new-leaf green.",
+    "introduction": "Blossom looks pale because it is seen against dark, wet branches. Keeping that contrast is what separates this palette from an ordinary set of pinks.",
+    "colors": [
+      { "name": "Petal White", "hex": "#FEF5F6", "recommendedUse": "Page background and open space", "share": 32 },
+      { "name": "Sakura", "hex": "#F7C6D3", "recommendedUse": "Lead panels, fabric and illustration", "share": 26 },
+      { "name": "Late Bloom", "hex": "#E58FA9", "recommendedUse": "Accents, buttons and flower centers", "share": 13 },
+      { "name": "Rainwashed Sky", "hex": "#CFE0E8", "recommendedUse": "Cool backgrounds and shadows", "share": 14 },
+      { "name": "New Leaf", "hex": "#A9BF7E", "recommendedUse": "Small fresh details", "share": 6 },
+      { "name": "Wet Branch", "hex": "#4C3638", "recommendedUse": "Text, lines and structure", "share": 9 }
+    ],
+    "whyItWorks": "The pinks are cool and slightly blue, so they sit naturally with Rainwashed Sky. Wet Branch gives strong contrast without the harshness of black.",
+    "balance": "Use petals generously and branches sparingly, as thin lines. New Leaf should be the smallest color.",
+    "usageIdeas": [
+      {
+        "title": "Spring campaign",
+        "description": "Sakura shapes on Petal White with Wet Branch type and one Late Bloom button."
+      },
+      {
+        "title": "Stationery",
+        "description": "Draw a single dark branch across the corner and leave the rest open."
+      },
+      {
+        "title": "Seasonal window",
+        "description": "Paper blossom on real branches against a pale blue backdrop."
+      }
+    ],
+    "mistakes": [
+      "Covering the full design in blossom. The effect depends on empty sky.",
+      "Using a warm salmon in place of Sakura, which changes the mood from spring to summer."
+    ],
+    "alternative": "For an evening version, set the pinks on deep indigo instead of white.",
+    "relatedPalettes": [
+      "soft-girl-aesthetic",
+      "dusty-rose",
+      "cottagecore-garden"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "winter-wonderland",
+    "slug": "winter-wonderland",
+    "title": "Winter Wonderland",
+    "scene": "snow",
+    "categories": [
+      "seasonal",
+      "aesthetic",
+      "pastel"
+    ],
+    "mood": [
+      "magical",
+      "crisp",
+      "festive"
+    ],
+    "tags": [
+      "winter",
+      "ice",
+      "holiday",
+      "berry"
+    ],
+    "season": [
+      "winter"
+    ],
+    "occasion": [
+      "christmas",
+      "new year"
+    ],
+    "description": "Fresh powder, glacier blue and moonlit indigo with a single frozen berry red.",
+    "introduction": "This is the storybook side of winter: blue shadows, a moonlit sky and one red berry on a white branch. It feels festive without the usual red and green.",
+    "colors": [
+      { "name": "Fresh Powder", "hex": "#F6FAFD", "recommendedUse": "Background and snow", "share": 34 },
+      { "name": "Ice Crystal", "hex": "#CFE6F2", "recommendedUse": "Soft panels, ribbon and lights", "share": 24 },
+      { "name": "Glacier", "hex": "#7FB2D0", "recommendedUse": "Secondary shapes and illustration", "share": 17 },
+      { "name": "Moonlit Indigo", "hex": "#263A66", "recommendedUse": "Night sky, text and dark sections", "share": 17 },
+      { "name": "Frozen Berry", "hex": "#B32D4A", "recommendedUse": "One bright accent", "share": 8 }
+    ],
+    "whyItWorks": "Four blues run from almost white to deep indigo, which creates a feeling of distance. The berry is the only warm color, so the eye finds it immediately.",
+    "balance": "Treat white and ice as the landscape and indigo as the sky. One berry detail per layout is plenty.",
+    "usageIdeas": [
+      {
+        "title": "Holiday card",
+        "description": "A Moonlit Indigo sky, white hills and a small berry-red mailbox, scarf or bird."
+      },
+      {
+        "title": "Party table",
+        "description": "White linen, blue glass and a berry sprig at each place."
+      },
+      {
+        "title": "Seasonal shop banner",
+        "description": "Indigo background with Fresh Powder text and a berry button."
+      }
+    ],
+    "mistakes": [
+      "Adding green and gold as well, which returns the scheme to a standard Christmas look.",
+      "Using Glacier for small text on white. Switch to indigo."
+    ],
+    "alternative": "Replace Frozen Berry with silver-grey for a palette that lasts through February.",
+    "relatedPalettes": [
+      "frosted-pine",
+      "blue-coastal-wedding",
+      "midnight-elegance"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "earthy-terracotta",
+    "slug": "earthy-terracotta",
+    "title": "Earthy Terracotta",
+    "scene": "still",
+    "categories": [
+      "earth-tones",
+      "living-room",
+      "kitchen",
+      "bathroom"
+    ],
+    "mood": [
+      "earthy",
+      "handmade",
+      "warm"
+    ],
+    "tags": [
+      "terracotta",
+      "clay",
+      "rust",
+      "ceramic"
+    ],
+    "season": [
+      "autumn"
+    ],
+    "room": [
+      "living-room",
+      "kitchen",
+      "bathroom"
+    ],
+    "description": "Kiln-fired clay, rust and ochre softened by chalk and a smoky blue-grey.",
+    "introduction": "Handmade ceramics never come out one flat color. This palette covers the range you get from a kiln, from chalky slip to iron rust, with a smoky glaze as contrast.",
+    "colors": [
+      { "name": "Chalk Slip", "hex": "#F1E8DD", "recommendedUse": "Walls and page background", "share": 32 },
+      { "name": "Fired Clay", "hex": "#C4704B", "recommendedUse": "Tile, textiles and lead panels", "share": 22 },
+      { "name": "Iron Rust", "hex": "#8C4227", "recommendedUse": "Deep accents and leather", "share": 13 },
+      { "name": "Raw Ochre", "hex": "#D2A052", "recommendedUse": "Highlights and secondary details", "share": 13 },
+      { "name": "Smoke Glaze", "hex": "#7D8C93", "recommendedUse": "Cool contrast, paint or ceramics", "share": 12 },
+      { "name": "Burnt Umber", "hex": "#43302A", "recommendedUse": "Text, metal and grounding", "share": 8 }
+    ],
+    "whyItWorks": "Clay, rust and ochre are all iron-based earth colors, which is why they look so natural together. Smoke Glaze is a quiet blue, the opposite of orange, and makes the clay look brighter.",
+    "balance": "Let Chalk Slip lead and Fired Clay follow. Use Smoke Glaze once in every group of objects.",
+    "usageIdeas": [
+      {
+        "title": "Living room",
+        "description": "Chalk walls, a rust leather chair and a shelf of mixed ceramics in clay, ochre and smoke."
+      },
+      {
+        "title": "Kitchen",
+        "description": "Handmade clay tile behind the stove with smoke-blue lower cabinets."
+      },
+      {
+        "title": "Maker's branding",
+        "description": "Burnt Umber stamp on chalk paper with a Fired Clay belly band."
+      }
+    ],
+    "mistakes": [
+      "Choosing machine-perfect tile. Slight variation is what makes terracotta attractive.",
+      "Combining it with cherry-red wood, which competes with the rust."
+    ],
+    "alternative": "Remove the ochre and add olive if you prefer a Mediterranean direction.",
+    "relatedPalettes": [
+      "terracotta-courtyard",
+      "desert-sand",
+      "desert-sunset"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "id": "midnight-elegance",
+    "slug": "midnight-elegance",
+    "title": "Midnight Elegance",
+    "scene": "night",
+    "categories": [
+      "luxury",
+      "fashion",
+      "branding",
+      "bedroom"
+    ],
+    "mood": [
+      "sophisticated",
+      "dramatic",
+      "confident"
+    ],
+    "tags": [
+      "navy",
+      "black tie",
+      "dark mode",
+      "silver"
+    ],
+    "season": [
+      "winter"
+    ],
+    "room": [
+      "bedroom"
+    ],
+    "occasion": [
+      "gala",
+      "new year"
+    ],
+    "description": "Midnight navy, velvet plum and moonlight silver for black-tie drama.",
+    "introduction": "Black can look flat in print, on screens and in fabric. Midnight blue keeps the formality and adds depth, especially next to silver and a dark plum.",
+    "colors": [
+      { "name": "Midnight Navy", "hex": "#101B33", "recommendedUse": "Main dark background, suits and walls", "share": 38 },
+      { "name": "Evening Blue", "hex": "#2C4068", "recommendedUse": "Panels, layers and secondary blocks", "share": 20 },
+      { "name": "Velvet Plum", "hex": "#4A2545", "recommendedUse": "Rich accents and upholstery", "share": 12 },
+      { "name": "Moonlight Silver", "hex": "#C6CBD6", "recommendedUse": "Text on dark, metal and trim", "share": 18 },
+      { "name": "Starlight", "hex": "#F3F2EE", "recommendedUse": "Headlines on dark and relief", "share": 12 }
+    ],
+    "whyItWorks": "Navy, blue and plum are neighbours with very little lightness, so they create depth instead of contrast. Silver and Starlight are cool enough to look like reflected light.",
+    "balance": "This palette is meant to be mostly dark. Keep the lightest colors for text, edges and highlights.",
+    "usageIdeas": [
+      {
+        "title": "Evening invitation",
+        "description": "Starlight lettering on Midnight Navy with a silver edge."
+      },
+      {
+        "title": "Dark-mode interface",
+        "description": "Navy for the page, Evening Blue for cards and silver for secondary text."
+      },
+      {
+        "title": "Bedroom",
+        "description": "Navy walls, plum velvet cushions and crisp pale bedding for contrast."
+      }
+    ],
+    "mistakes": [
+      "Placing Velvet Plum text on navy, where it disappears.",
+      "Using bright gold with the silver. Pick one metal and repeat it."
+    ],
+    "alternative": "Replace plum with emerald for a cooler, more jewel-like evening.",
+    "relatedPalettes": [
+      "emerald-and-gold",
+      "dark-academia",
+      "burgundy-wedding"
+    ],
+    "origin": "original",
+    "verified": true,
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "editorsPick": true
+  },
+  {
+    "id": "tropical-paradise",
+    "slug": "tropical-paradise",
+    "title": "Tropical Paradise",
+    "scene": "waves",
+    "categories": [
+      "nature",
+      "aesthetic"
+    ],
+    "mood": [],
+    "tags": [],
+    "description": "Tropical Paradise is a six-color ColorBase Pin palette. Its HEX codes are being checked against the original artwork before publication.",
+    "introduction": "",
+    "colors": [
+      { "name": "Lagoon Deep", "hex": "#1F5F78", "recommendedUse": "", "share": 0 },
+      { "name": "Palm Jade", "hex": "#3E8E7E", "recommendedUse": "", "share": 0 },
+      { "name": "Aqua Mist", "hex": "#9ED9D8", "recommendedUse": "", "share": 0 },
+      { "name": "Coconut Cream", "hex": "#F7F2E8", "recommendedUse": "", "share": 0 },
+      { "name": "Hibiscus Glow", "hex": "#F48C7F", "recommendedUse": "", "share": 0 },
+      { "name": "Coral Sand", "hex": "#E8C6A7", "recommendedUse": "", "share": 0 }
+    ],
+    "whyItWorks": "",
+    "balance": "",
+    "usageIdeas": [],
+    "mistakes": [],
+    "alternative": "",
+    "relatedPalettes": [],
+    "origin": "pinterest",
+    "verified": false,
+    "status": "draft"
+  },
+  {
+    "id": "romantic-rose-garden",
+    "slug": "romantic-rose-garden",
+    "title": "Romantic Rose Garden",
+    "scene": "florals",
+    "categories": [
+      "aesthetic",
+      "wedding"
+    ],
+    "mood": [],
+    "tags": [],
+    "description": "Romantic Rose Garden is a six-color ColorBase Pin palette. Its HEX codes are being checked against the original artwork before publication.",
+    "introduction": "",
+    "colors": [
+      { "name": "Rose Velvet", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Blush Petal", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Peony Mist", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Ivory Bloom", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Apricot Glow", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Sage Whisper", "hex": null, "recommendedUse": "", "share": 0 }
+    ],
+    "whyItWorks": "",
+    "balance": "",
+    "usageIdeas": [],
+    "mistakes": [],
+    "alternative": "",
+    "relatedPalettes": [],
+    "origin": "pinterest",
+    "verified": false,
+    "status": "draft"
+  },
+  {
+    "id": "misty-mountains",
+    "slug": "misty-mountains",
+    "title": "Misty Mountains",
+    "scene": "snow",
+    "categories": [
+      "nature"
+    ],
+    "mood": [],
+    "tags": [],
+    "description": "Misty Mountains is a six-color ColorBase Pin palette. Its HEX codes are being checked against the original artwork before publication.",
+    "introduction": "",
+    "colors": [
+      { "name": "Pine Shadow", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Glacier Blue", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Cloud Stone", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Snow Veil", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Dawn Heather", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Moss Granite", "hex": null, "recommendedUse": "", "share": 0 }
+    ],
+    "whyItWorks": "",
+    "balance": "",
+    "usageIdeas": [],
+    "mistakes": [],
+    "alternative": "",
+    "relatedPalettes": [],
+    "origin": "pinterest",
+    "verified": false,
+    "status": "draft"
+  },
+  {
+    "id": "mediterranean-sunset",
+    "slug": "mediterranean-sunset",
+    "title": "Mediterranean Sunset",
+    "scene": "sunset",
+    "categories": [
+      "nature",
+      "aesthetic"
+    ],
+    "mood": [],
+    "tags": [],
+    "description": "Mediterranean Sunset is a six-color ColorBase Pin palette. Its HEX codes are being checked against the original artwork before publication.",
+    "introduction": "",
+    "colors": [
+      { "name": "Midnight Tide", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Sea Glass", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Mist Blue", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Sand Shell", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Sunlit Coral", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Drift Sage", "hex": null, "recommendedUse": "", "share": 0 }
+    ],
+    "whyItWorks": "",
+    "balance": "",
+    "usageIdeas": [],
+    "mistakes": [],
+    "alternative": "",
+    "relatedPalettes": [],
+    "origin": "pinterest",
+    "verified": false,
+    "status": "draft"
+  },
+  {
+    "id": "autumn-forest",
+    "slug": "autumn-forest",
+    "title": "Autumn Forest",
+    "scene": "forest",
+    "categories": [
+      "nature",
+      "seasonal"
+    ],
+    "mood": [],
+    "tags": [],
+    "description": "Autumn Forest is a six-color ColorBase Pin palette. Its HEX codes are being checked against the original artwork before publication.",
+    "introduction": "",
+    "colors": [
+      { "name": "Maple Ember", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Rust Meadow", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Golden Birch", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Fog Linen", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Moss Trail", "hex": null, "recommendedUse": "", "share": 0 },
+      { "name": "Cranberry Bark", "hex": null, "recommendedUse": "", "share": 0 }
+    ],
+    "whyItWorks": "",
+    "balance": "",
+    "usageIdeas": [],
+    "mistakes": [],
+    "alternative": "",
+    "relatedPalettes": [],
+    "origin": "pinterest",
+    "verified": false,
+    "status": "draft"
+  }
+]

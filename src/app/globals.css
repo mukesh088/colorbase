@@ -424,6 +424,56 @@
   }
 }
 
+/* Loading and page-change motion. Opacity only on the page wrapper, so sticky and fixed children keep working. */
+.page-enter {
+  animation: page-fade 260ms ease-out;
+}
+
+.loading-delayed {
+  animation: page-fade 260ms ease-out 120ms both;
+}
+
+.loading-bar {
+  transform-origin: bottom;
+  animation: loading-bar 1s ease-in-out infinite;
+}
+
+/* Soft placeholder behind artwork until the image paints over it. */
+.artwork {
+  background: linear-gradient(110deg, var(--muted) 30%, var(--card) 50%, var(--muted) 70%);
+  background-size: 200% 100%;
+}
+
+/* Cards ease in while scrolling, in browsers with scroll-driven animations. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: page-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes loading-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
 @keyframes skeleton-shimmer {
   0% {
     background-position: 100% 0;
@@ -635,6 +685,9 @@
   .animate-accordion-up,
   .faq-answer,
   .skeleton,
+  .page-enter,
+  .loading-delayed,
+  .loading-bar,
   .btn-gradient,
   .picker-wave {
     animation: none !important;

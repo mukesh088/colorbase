@@ -10,6 +10,8 @@ import { getStudioGradients } from "@/lib/data/gradient-library";
 import { HomeImageStarter } from "./home-image-starter";
 import { PaletteDiscovery } from "@/components/home/palette-discovery";
 import { ColorSwatchImage } from "@/components/library/color-swatch-image";
+import { PaletteGrid } from "@/components/inspiration/palette-tile";
+import { getPublishedPalettes, toFinderItem } from "@/lib/inspiration";
 import type { ReactNode } from "react";
 
 const POPULAR_COLORS = [
@@ -36,6 +38,19 @@ export function HomeBelowFold() {
     <div>
       <HomeImageStarter />
       <PaletteDiscovery />
+
+      <HomeSection
+        title="Color inspiration"
+        href="/inspiration"
+        description="Palettes for rooms, weddings, brands and seasons, with named HEX codes, previews and artwork to download."
+      >
+        <PaletteGrid
+          items={getPublishedPalettes()
+            .filter((p) => p.editorsPick)
+            .slice(0, 8)
+            .map(toFinderItem)}
+        />
+      </HomeSection>
 
       <HomeSection
         title="All tools by menu"

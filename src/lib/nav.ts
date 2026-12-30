@@ -88,6 +88,7 @@ import {
 } from "lucide-react";
 
 export const LIBRARY_LINKS = [
+  { href: "/inspiration", title: "Inspiration", fullTitle: "Color Inspiration", icon: Sparkles },
   { href: "/colors", title: "Colors", fullTitle: "Color Library", icon: Library },
   { href: "/brands", title: "Brands", fullTitle: "Brand Colors", icon: Building2 },
   { href: "/color-names", title: "Names", fullTitle: "Color Names", icon: Type },
@@ -115,7 +116,20 @@ export const COLOR_CODE_NAV = [
 export const PRIMARY_NAV = [
   { href: "/color-picker", title: "Color Picker" },
   { href: "/image-color-picker", title: "Image Picker" },
-  { href: "/interior-colors", title: "Interior" },
+  {
+    href: "/inspiration",
+    title: "Inspiration",
+    children: [
+      { href: "/inspiration", title: "All color inspiration" },
+      { href: "/inspiration/aesthetic", title: "Aesthetic palettes" },
+      { href: "/inspiration/wedding", title: "Wedding palettes" },
+      { href: "/inspiration/bedroom", title: "Bedroom palettes" },
+      { href: "/inspiration/living-room", title: "Living room palettes" },
+      { href: "/inspiration/seasonal", title: "Seasonal palettes" },
+      { href: "/interior-colors", title: "Interior colors from photos" },
+      { href: "/shades", title: "Shades of every color" },
+    ],
+  },
   {
     href: "/flags",
     title: "Explore",
