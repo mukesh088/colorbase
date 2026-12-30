@@ -184,3 +184,7 @@ Flip `"verified": true` in the data file once a value is confirmed; the page the
 - Homepage links to `/inspiration` (hero button and card). Pages fade in on load, reload and navigation, with a top progress bar (`route-progress.tsx`).
 - Checks: 169/169 tests, tsc clean, lint 0 errors in source, build OK, all 60 new sitemap URLs and 1,539 linked URLs load, layouts checked at 360/390/768/1024/1440.
 - **By hand:** Pinterest appeal and hosting items in `docs/pinterest-domain-audit.md`.
+
+### TCS brand colors corrected — 2026-12-30
+- `/brands/tata-consultancy-services` now lists black `#000000` and white `#FFFFFF`, at the company's request. The old `/ee3984` page redirects (308) to it.
+- **By hand:** after deployment, reply to TCS and request re-indexing of the page in Search Console.

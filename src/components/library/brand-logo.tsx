@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { brandInitial, brandLogoSrc, brandMarkHex } from "@/lib/data/brand-logos";
-import { getTextColor } from "@/lib/colors/convert";
+import { getLuminance, getTextColor, hexToRgb } from "@/lib/colors/convert";
 import { cn } from "@/lib/utils";
 
 const sizes = {
@@ -36,6 +36,8 @@ export function BrandLogo({
   const box = sizes[size];
   const src = brandLogoSrc(slug, mark, logoUrl);
   const failed = failedSrc === src;
+  // Black marks disappear on dark cards, so they get a white tile in dark mode.
+  const darkMark = src.startsWith("https://cdn.simpleicons.org/") && getLuminance(hexToRgb(mark)) < 0.02;
 
   if (failed) {
     return (
@@ -58,7 +60,7 @@ export function BrandLogo({
   }
 
   return (
-    <span className={cn("inline-flex items-center justify-center", box, className)} aria-hidden>
+    <span className={cn("inline-flex items-center justify-center", darkMark && "dark:rounded-2xl dark:bg-white dark:p-2", box, className)} aria-hidden>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}

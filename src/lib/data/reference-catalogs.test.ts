@@ -13,6 +13,9 @@ import { getAllNamedColors, getIndexableNamedColors, getNamedColor } from "./col
 import { SITEMAP_IDS, sitemapForId } from "@/lib/sitemaps";
 import { catalogRouteDecision } from "@/lib/catalog-routes";
 
+// Colors confirmed by the company itself; checked separately in brands-sitemap.test.ts.
+const COMPANY_CONFIRMED = new Set(["tata-consultancy-services"]);
+
 describe("source-backed catalog expansion", () => {
   it("contains 3,000 unique expanded brands and 1,000 published color names", () => {
     expect(brandRecords).toHaveLength(3000);
@@ -27,6 +30,7 @@ describe("source-backed catalog expansion", () => {
     for (const record of brandRecords) {
       const brand = getBrandBySlug(record.slug)!;
       expect(brand.name).toBe(record.name);
+      if (COMPANY_CONFIRMED.has(record.slug)) continue;
       expect(brand.primary).toEqual([record.hex]);
       expect(brand.secondary).toEqual([]);
       expect(record.hex).toMatch(/^#[a-f0-9]{6}$/);

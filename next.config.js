@@ -172,6 +172,12 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // Former, incorrect TCS color. The company's approved logo colors are black and white.
+        source: "/brands/tata-consultancy-services/ee3984",
+        destination: "/brands/tata-consultancy-services",
+        permanent: true,
+      },
+      {
         source: "/tools/table-generator",
         destination: "/tools",
         permanent: true,
