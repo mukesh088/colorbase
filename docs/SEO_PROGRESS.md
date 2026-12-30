@@ -181,5 +181,6 @@ Flip `"verified": true` in the data file once a value is confirmed; the page the
 - Drafts (noindex, not in the sitemap): `tropical-paradise`, `romantic-rose-garden`, `misty-mountains`, `mediterranean-sunset`, `autumn-forest`. **By hand:** supply the original artwork so the HEX codes can be verified (`docs/add-new-palette.md`).
 - Shade charts use CSS and published-list color names only, never the generated `catalog` names.
 - `npm audit`: 6 vulnerable packages → 0 (Next.js 15.5.28 → 15.5.31).
+- Homepage links to `/inspiration` (hero button and card). Pages fade in on load, reload and navigation, with a top progress bar (`route-progress.tsx`).
 - Checks: 169/169 tests, tsc clean, lint 0 errors in source, build OK, all 60 new sitemap URLs and 1,539 linked URLs load, layouts checked at 360/390/768/1024/1440.
 - **By hand:** Pinterest appeal and hosting items in `docs/pinterest-domain-audit.md`.

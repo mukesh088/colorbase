@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import { Providers } from "@/components/providers";
+import { RouteProgress } from "@/components/layout/route-progress";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { FloatingSocialDockClient } from "@/components/layout/floating-social-dock-client";
@@ -96,6 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           >
             Skip to main content
           </a>
+          <RouteProgress />
           <div className="flex min-h-dvh flex-col">
             <Header />
             <main

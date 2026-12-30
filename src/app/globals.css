@@ -426,7 +426,55 @@
 
 /* Loading and page-change motion. Opacity only on the page wrapper, so sticky and fixed children keep working. */
 .page-enter {
-  animation: page-fade 260ms ease-out;
+  animation: page-enter 420ms ease-out;
+}
+
+/* Starts just above 0 so browsers still count the content as painted (LCP). */
+@keyframes page-enter {
+  from {
+    opacity: 0.01;
+  }
+}
+
+.route-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 3px;
+  pointer-events: none;
+  transform-origin: left;
+  background: linear-gradient(90deg, #db2777, #f59e0b, #7c3aed);
+}
+
+.route-progress-loading {
+  animation: route-progress-loading 10s cubic-bezier(0.08, 0.75, 0.2, 1) both;
+}
+
+.route-progress-done {
+  animation: route-progress-done 600ms ease-out both;
+}
+
+@keyframes route-progress-loading {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(0.92);
+  }
+}
+
+@keyframes route-progress-done {
+  from {
+    transform: scaleX(0.35);
+  }
+  60% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 0;
+  }
 }
 
 .loading-delayed {
@@ -671,6 +719,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .route-progress {
+    display: none;
+  }
+
   .card-lift,
   .card-lift:hover,
   .animate-rise,

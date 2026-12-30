@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
-import { ArrowRight, Check, Contrast, ImagePlus, LayoutDashboard, Palette, Pipette } from "lucide-react";
+import { ArrowRight, Check, Contrast, ImagePlus, LayoutDashboard, Palette, Pipette, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ColorSearchBox } from "@/components/search/color-search-box";
 import { FlagshipPicker } from "./flagship-picker";
@@ -39,6 +39,12 @@ export function HomeHero() {
               <Link prefetch={false} href="/palette-generator">
                 <Palette className="h-4 w-4" />
                 Generate Palette
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="home-studio-secondary-btn">
+              <Link prefetch={false} href="/inspiration">
+                <Sparkles className="h-4 w-4" />
+                Color Inspiration
               </Link>
             </Button>
             <Link prefetch={false} href="/contrast-checker" className="home-studio-secondary">
@@ -146,6 +152,13 @@ export function HomeHero() {
             description: "Soft moving color fields for heroes.",
             href: "/animated-gradient-generator",
             accent: "#db2777",
+          },
+          {
+            icon: Sparkles,
+            name: "Browse color inspiration",
+            description: "Palettes for rooms, weddings and moods.",
+            href: "/inspiration",
+            accent: "#ea580c",
           },
         ].map(({ icon: Icon, name, description, href, accent }) => (
           <Link key={href} href={href} prefetch={false} style={{ "--wf-accent": accent } as CSSProperties}>
